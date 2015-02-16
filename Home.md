@@ -1,7 +1,7 @@
 #Introduction
 Cart_console provides common user interface and plug-in capability to back end services.
 #Installation
-1. Install services.  Examples include [rtl_fm-scanner](https://github.com/john-/rtl_fm-scanner) and [leaderboard](https://github.com/john-/leaderboard).
+1. Install services.  Examples include [rtl_fm-scanner](https://github.com/john-/rtl_fm-scanner) and [leaderboard](https://github.com/john-/leaderboard).  *Note:* See README of each service for its dependencies and installation instructions.
 2. Copy bin/main.html to location accessible by Web server.  For testing purposes file can be opened directly in browser.
 3. Update main.html to contain urls for back end services (`plugins =`).
 
