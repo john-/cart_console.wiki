@@ -7,4 +7,5 @@ Cart_console provides common user interface and plug-in capability to back end s
 
 #Running
 Cart_console checks availability of services at load time.  If a service is not found or not running there will be no button will be created in the user interface.  If service is made available a page refresh will recognize it and populate the user interface with a button.
+
 Upon page load Websocket connections will be made to each service.  These will time out after a period of inactivity.  Refresh the page to reconnect.
