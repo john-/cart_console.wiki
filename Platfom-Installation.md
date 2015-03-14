@@ -124,7 +124,6 @@ DBD::SQLite
 git clone git@github.com:john-/rtl_fm-scanner.git
 cp freqs.db to data dir
 
-
 git@github.com:john-/cart_console.git
 change urls
 
@@ -139,28 +138,28 @@ http://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.js
 
 when ttl-usb cable is plugged in:
 
-Mar  6 17:58:34  kernel: [41930.912606] usb 1-1: new full-speed USB device number 7 using xhci_hcd
-Mar  6 17:58:34  kernel: usb 1-1: new full-speed USB device number 7 using xhci_hcd
-Mar  6 17:58:34  kernel: [41931.078300] usb 1-1: New USB device found, idVendor=10c4, idProduct=ea60
-Mar  6 17:58:34  kernel: [41931.078302] usb 1-1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
-Mar  6 17:58:34  kernel: [41931.078304] usb 1-1: Product: CP2104 USB to UART Bridge Controller
-Mar  6 17:58:34  kernel: [41931.078305] usb 1-1: Manufacturer: Silicon Labs
-Mar  6 17:58:34  kernel: [41931.078306] usb 1-1: SerialNumber: 008F8A6D
-Mar  6 17:58:34  kernel: usb 1-1: New USB device found, idVendor=10c4, idProduct=ea60
-Mar  6 17:58:34  kernel: usb 1-1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
-Mar  6 17:58:34  kernel: usb 1-1: Product: CP2104 USB to UART Bridge Controller
-Mar  6 17:58:34  kernel: usb 1-1: Manufacturer: Silicon Labs
-Mar  6 17:58:34  kernel: usb 1-1: SerialNumber: 008F8A6D
-Mar  6 17:58:34  mtp-probe: checking bus 1, device 7: "/sys/devices/pci0000:00/0000:00:14.0/usb1/1-1"
-Mar  6 17:58:34  mtp-probe: bus: 1, device: 7 was not an MTP device
-Mar  6 17:58:35  kernel: [41932.098429] usbcore: registered new interface driver cp210x
-Mar  6 17:58:35  kernel: [41932.098448] usbserial: USB Serial support registered for cp210x
-Mar  6 17:58:35  kernel: [41932.098475] cp210x 1-1:1.0: cp210x converter detected
-Mar  6 17:58:35  kernel: [41932.098845] usb 1-1: cp210x converter now attached to ttyUSB0
-Mar  6 17:58:35  kernel: usbcore: registered new interface driver cp210x
-Mar  6 17:58:35  kernel: usbserial: USB Serial support registered for cp210x
-Mar  6 17:58:35  kernel: cp210x 1-1:1.0: cp210x converter detected
-Mar  6 17:58:35  kernel: usb 1-1: cp210x converter now attached to ttyUSB0
+    Mar  6 17:58:34  kernel: [41930.912606] usb 1-1: new full-speed USB device number 7 using xhci_hcd
+    Mar  6 17:58:34  kernel: usb 1-1: new full-speed USB device number 7 using xhci_hcd
+    Mar  6 17:58:34  kernel: [41931.078300] usb 1-1: New USB device found, idVendor=10c4, idProduct=ea60
+    Mar  6 17:58:34  kernel: [41931.078302] usb 1-1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+    Mar  6 17:58:34  kernel: [41931.078304] usb 1-1: Product: CP2104 USB to UART Bridge Controller
+    Mar  6 17:58:34  kernel: [41931.078305] usb 1-1: Manufacturer: Silicon Labs
+    Mar  6 17:58:34  kernel: [41931.078306] usb 1-1: SerialNumber: 008F8A6D
+    Mar  6 17:58:34  kernel: usb 1-1: New USB device found, idVendor=10c4, idProduct=ea60
+    Mar  6 17:58:34  kernel: usb 1-1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+    Mar  6 17:58:34  kernel: usb 1-1: Product: CP2104 USB to UART Bridge Controller
+    Mar  6 17:58:34  kernel: usb 1-1: Manufacturer: Silicon Labs
+    Mar  6 17:58:34  kernel: usb 1-1: SerialNumber: 008F8A6D
+    Mar  6 17:58:34  mtp-probe: checking bus 1, device 7: "/sys/devices/pci0000:00/0000:00:14.0/usb1/1-1"
+    Mar  6 17:58:34  mtp-probe: bus: 1, device: 7 was not an MTP device
+    Mar  6 17:58:35  kernel: [41932.098429] usbcore: registered new interface driver cp210x
+    Mar  6 17:58:35  kernel: [41932.098448] usbserial: USB Serial support registered for cp210x
+    Mar  6 17:58:35  kernel: [41932.098475] cp210x 1-1:1.0: cp210x converter detected
+    Mar  6 17:58:35  kernel: [41932.098845] usb 1-1: cp210x converter now attached to ttyUSB0
+    Mar  6 17:58:35  kernel: usbcore: registered new interface driver cp210x
+    Mar  6 17:58:35  kernel: usbserial: USB Serial support registered for cp210x
+    Mar  6 17:58:35  kernel: cp210x 1-1:1.0: cp210x converter detected
+    Mar  6 17:58:35  kernel: usb 1-1: cp210x converter now attached to ttyUSB0
 
 sudo screen -t 'ttyUSB0 115200 8n1' /dev/ttyUSB0 115200,-ixoff,-ixon
 # screen /dev/ttyUSB0 (may not be accurate)
