@@ -71,13 +71,13 @@ the rest of wireless section is for reference and not needed
 ls /sys/class/net
 eth0  ip6tnl0  lo  sit0  wlan0
 
-[  208.394540@3] ieee80211 phy0: rt2x00_set_rt: Info - RT chipset 5592, rev 0222 detected
-[  208.409532@3] ieee80211 phy0: rt2x00_set_rf: Info - RF chipset 000f detected
-[  208.410434@3] ieee80211 phy0: Selected rate control algorithm 'minstrel_ht'
-[  208.412028@3] usbcore: registered new interface driver rt2800usb
-[  208.454536@3] ieee80211 phy0: rt2x00lib_request_firmware: Info - Loading firmware file 'rt2870.bin'
-[  208.459468@3] ieee80211 phy0: rt2x00lib_request_firmware: Info - Firmware detected - version: 0.29
-[  208.836332@3] IPv6: ADDRCONF(NETDEV_UP): wlan0: link is not ready
+    [  208.394540@3] ieee80211 phy0: rt2x00_set_rt: Info - RT chipset 5592, rev 0222 detected
+    [  208.409532@3] ieee80211 phy0: rt2x00_set_rf: Info - RF chipset 000f detected
+    [  208.410434@3] ieee80211 phy0: Selected rate control algorithm 'minstrel_ht'
+    [  208.412028@3] usbcore: registered new interface driver rt2800usb
+    [  208.454536@3] ieee80211 phy0: rt2x00lib_request_firmware: Info - Loading firmware file 'rt2870.bin'
+    [  208.459468@3] ieee80211 phy0: rt2x00lib_request_firmware: Info - Firmware detected - version: 0.29
+    [  208.836332@3] IPv6: ADDRCONF(NETDEV_UP): wlan0: link is not ready
 
 before messing with network config:
 
