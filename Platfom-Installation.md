@@ -1,4 +1,4 @@
-Odroid
+#Odroid
 
 Changed hostname
 apt-get zsh
@@ -36,8 +36,7 @@ cat /sys/devices/virtual/thermal/thermal_zone0/temp # diff is * 1000 ?
 without case (idle): 38
 with case (idle): 43
 
-wireless
---------
+##wireless
 
 getting rid of network-manager:
 apt-get purge network-manager
@@ -104,8 +103,7 @@ update-rc.d -f networking remove     # added it back in after this
 I had to disable serial council because apparently without interface plugged in there is bash process that consumes 100% cpu
 to get serial console edit /media/boot/boot.ini  (both tty0 only.  I serial console was flaky/unworkable with both)
 
-/home/pub
----------
+##/home/pub
 
 apt-get install libdbix-connector-perl
 
@@ -135,8 +133,7 @@ http://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css
 http://code.jquery.com/jquery-1.11.2.js
 http://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.js
 
-laptop
-------
+#laptop
 
 when ttl-usb cable is plugged in:
 
@@ -167,17 +164,17 @@ sudo screen -t 'ttyUSB0 115200 8n1' /dev/ttyUSB0 115200,-ixoff,-ixon
 # screen /dev/ttyUSB0 (may not be accurate)
 
 
-HackRF
+##HackRF
 
 1. udev rules were created when installing hackrf from git
 2. create plugdev group
 3. add user to plugdev group
 
-gr-osmosdr
+##gr-osmosdr
 
 cmake ../ -DENABLE_FCD=OFF    # otherwise gqrx does not compile
 
-gqrx
+##gqrx
 
 export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/usr/local/lib64/pkgconfigexport PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/usr/local/lib64/pkgconfig
 qmake-qt4 ..
