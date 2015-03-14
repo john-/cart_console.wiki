@@ -6,8 +6,7 @@ apt-get zsh
 
 dpkg-reconfigure tzdata
 
-
-"# mkdir /home/pub"
+# mkdir /home/pub
 chgrp operator pub
 chmod 775 pub/
 chmod g+s pub/
