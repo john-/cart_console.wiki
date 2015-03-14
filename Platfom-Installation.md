@@ -1,0 +1,194 @@
+Odroid
+
+Changed hostname
+apt-get zsh
+
+dpkg-reconfigure tzdata
+
+for each user
+- useradd -m <username>
+- su <username>
+- passwd
+- # chsh <username>
+
+add <user> to group operator
+
+# mkdir /home/pub
+chgrp operator pub
+chmod 775 pub/
+chmod g+s pub/
+
+
+
+/etc/sudoers.d/local "%operator        ALL=(ALL)       ALL"
+
+cd /home/pub
+install rtl-sdr: https://github.com/john-/rtl-sdr
+git checkout multi-file
+
+build % cmake ../ -DINSTALL_UDEV_RULES=ON
+
+odroid temperature
+
+cat /sys/devices/virtual/hwmon/hwmon0/temp1_input
+cat /sys/devices/virtual/thermal/thermal_zone0/temp # diff is * 1000 ?
+
+without case (idle): 38
+with case (idle): 43
+
+wireless
+--------
+
+getting rid of network-manager:
+apt-get purge network-manager
+The following packages will be REMOVED:
+  lubuntu-desktop* network-manager* network-manager-gnome*
+
+/etc/network/interfaces.d/eth0:     # not tested
+
+auto eth0
+    iface eth0 inet dhcp
+
+/etc/network/interfaces.d/wlan0:
+
+auto wlan0
+iface wlan0 inet dhcp
+    wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
+
+/etc/wpa_supplicant/wpa_supplicant.conf:
+
+ctrl_interface=DIR=/var/run/wpa_supplicant
+
+network={
+        ssid="the ssid"
+        scan_ssid=1
+        key_mgmt=WPA-PSK
+        psk=<use wpa_passphrase to generate>
+}
+
+the rest of wireless section is for reference and not needed
+
+ls /sys/class/net
+eth0  ip6tnl0  lo  sit0  wlan0
+
+[  208.394540@3] ieee80211 phy0: rt2x00_set_rt: Info - RT chipset 5592, rev 0222 detected
+[  208.409532@3] ieee80211 phy0: rt2x00_set_rf: Info - RF chipset 000f detected
+[  208.410434@3] ieee80211 phy0: Selected rate control algorithm 'minstrel_ht'
+[  208.412028@3] usbcore: registered new interface driver rt2800usb
+[  208.454536@3] ieee80211 phy0: rt2x00lib_request_firmware: Info - Loading firmware file 'rt2870.bin'
+[  208.459468@3] ieee80211 phy0: rt2x00lib_request_firmware: Info - Firmware detected - version: 0.29
+[  208.836332@3] IPv6: ADDRCONF(NETDEV_UP): wlan0: link is not ready
+
+before messing with network config:
+
+ps ax | grep network
+  978 ?        S      0:00 /sbin/dhclient -d -sf /usr/lib/NetworkManager/nm-dhcp-client.action -pf /run/sendsigs.omit.d/network-manager.dhclient-eth0.pid -lf /var/lib/NetworkManager/dhclient-d08fb60c-3822-4045-a112-c48592ef7eba-eth0.lease -cf /var/lib/NetworkManager/dhclient-eth0.conf eth0
+  981 ?        S      0:00 /usr/sbin/dnsmasq --no-resolv --keep-in-foreground --no-hosts --bind-interfaces --pid-file=/run/sendsigs.omit.d/network-manager.dnsmasq.pid --listen-address=127.0.1.1 --conf-file=/var/run/NetworkManager/dnsmasq.conf --cache-size=0 --proxy-dnssec --enable-dbus=org.freedesktop.NetworkManager.dnsmasq --conf-dir=/etc/NetworkManager/dnsmasq.d
+
+added /etc/network/interfaces.d/wlan0:
+
+auto wlan0
+iface wlan0 inet dhcp
+       wpa-ssid <the ssid>
+       wpa-psk <the pword>
+
+There was contention with wlan0 so had to do:
+
+/etc/init.d/networking stop   # probably stopped network manager.  Didn't work again
+
+tried:
+update-rc.d -f networking remove     # added it back in after this
+
+
+
+I had to disable serial council because apparently without interface plugged in there is bash process that consumes 100% cpu
+to get serial console edit /media/boot/boot.ini  (both tty0 only.  I serial console was flaky/unworkable with both)
+
+/home/pub
+---------
+
+apt-get install libdbix-connector-perl
+
+sqlite
+
+cpan
+Mojolicious
+Mojolicious::Plugin::RenderFile
+Mojolicious::Plugin::CORS
+DBD::SQLite
+
+git clone git@github.com:john-/rtl_fm-scanner.git
+cp freqs.db to data dir
+
+modified rtl-sdr
+
+/etc/modprobe.d/blacklist
+blacklist dvb-usb-rtl28xxu.ko
+
+git@github.com:john-/cart_console.git
+change urls
+
+install/configure nginx
+copy jquery locally:
+
+http://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css
+http://code.jquery.com/jquery-1.11.2.js
+http://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.js
+
+laptop
+------
+
+when ttl-usb cable is plugged in:
+
+Mar  6 17:58:34  kernel: [41930.912606] usb 1-1: new full-speed USB device number 7 using xhci_hcd
+Mar  6 17:58:34  kernel: usb 1-1: new full-speed USB device number 7 using xhci_hcd
+Mar  6 17:58:34  kernel: [41931.078300] usb 1-1: New USB device found, idVendor=10c4, idProduct=ea60
+Mar  6 17:58:34  kernel: [41931.078302] usb 1-1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Mar  6 17:58:34  kernel: [41931.078304] usb 1-1: Product: CP2104 USB to UART Bridge Controller
+Mar  6 17:58:34  kernel: [41931.078305] usb 1-1: Manufacturer: Silicon Labs
+Mar  6 17:58:34  kernel: [41931.078306] usb 1-1: SerialNumber: 008F8A6D
+Mar  6 17:58:34  kernel: usb 1-1: New USB device found, idVendor=10c4, idProduct=ea60
+Mar  6 17:58:34  kernel: usb 1-1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Mar  6 17:58:34  kernel: usb 1-1: Product: CP2104 USB to UART Bridge Controller
+Mar  6 17:58:34  kernel: usb 1-1: Manufacturer: Silicon Labs
+Mar  6 17:58:34  kernel: usb 1-1: SerialNumber: 008F8A6D
+Mar  6 17:58:34  mtp-probe: checking bus 1, device 7: "/sys/devices/pci0000:00/0000:00:14.0/usb1/1-1"
+Mar  6 17:58:34  mtp-probe: bus: 1, device: 7 was not an MTP device
+Mar  6 17:58:35  kernel: [41932.098429] usbcore: registered new interface driver cp210x
+Mar  6 17:58:35  kernel: [41932.098448] usbserial: USB Serial support registered for cp210x
+Mar  6 17:58:35  kernel: [41932.098475] cp210x 1-1:1.0: cp210x converter detected
+Mar  6 17:58:35  kernel: [41932.098845] usb 1-1: cp210x converter now attached to ttyUSB0
+Mar  6 17:58:35  kernel: usbcore: registered new interface driver cp210x
+Mar  6 17:58:35  kernel: usbserial: USB Serial support registered for cp210x
+Mar  6 17:58:35  kernel: cp210x 1-1:1.0: cp210x converter detected
+Mar  6 17:58:35  kernel: usb 1-1: cp210x converter now attached to ttyUSB0
+
+sudo screen -t 'ttyUSB0 115200 8n1' /dev/ttyUSB0 115200,-ixoff,-ixon
+# screen /dev/ttyUSB0 (may not be accurate)
+
+
+HackRF
+
+1. udev rules were created when installing hackrf from git
+2. create plugdev group
+3. add user to plugdev group
+
+gr-osmosdr
+
+cmake ../ -DENABLE_FCD=OFF    # otherwise gqrx does not compile
+
+gqrx
+
+export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/usr/local/lib64/pkgconfigexport PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/usr/local/lib64/pkgconfig
+qmake-qt4 ..
+
+if gnuradio does not see sources:
+
+https://forums.hak5.org/index.php?/topic/34367-no-source-in-grc-after-installing-rtl-sdr-and-gr-osmosdr/
+
+pwd
+/usr/local/share/gnuradio/grc/blocks
+
+cp rtlsdr_source.xml osmosdr_source.xml osmosdr_sink.xml /usr/share/gnuradio/grc/blocks/
+
+after upgrade to fedora 22 I had to recompile gnuradio for boost to be recognized
