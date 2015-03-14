@@ -6,10 +6,12 @@ apt-get zsh
 
 dpkg-reconfigure tzdata
 
-# mkdir /home/pub
+mkdir /home/pub
 chgrp operator pub
 chmod 775 pub/
 chmod g+s pub/
+
+/etc/sudoers.d/local "%operator        ALL=(ALL)       ALL"
 
 ##Per User
 for each user
@@ -17,19 +19,9 @@ for each user
 - su <username>
 - passwd
 - # chsh <username>
-
-add <user> to group operator
-
+- add <user> to group "operator"
 
 
-
-/etc/sudoers.d/local "%operator        ALL=(ALL)       ALL"
-
-cd /home/pub
-install rtl-sdr: https://github.com/john-/rtl-sdr
-git checkout multi-file
-
-build % cmake ../ -DINSTALL_UDEV_RULES=ON
 
 odroid temperature
 
@@ -106,8 +98,15 @@ update-rc.d -f networking remove     # added it back in after this
 I had to disable serial council because apparently without interface plugged in there is bash process that consumes 100% cpu
 to get serial console edit /media/boot/boot.ini  (both tty0 only.  I serial console was flaky/unworkable with both)
 
-##/home/pub
+##Package Installation
 
+###rtl-sdr
+
+cd /home/pub
+install rtl-sdr: https://github.com/john-/rtl-sdr
+git checkout multi-file
+
+build % cmake ../ -DINSTALL_UDEV_RULES=ON
 apt-get install libdbix-connector-perl
 
 sqlite
@@ -120,8 +119,6 @@ DBD::SQLite
 
 git clone git@github.com:john-/rtl_fm-scanner.git
 cp freqs.db to data dir
-
-modified rtl-sdr
 
 /etc/modprobe.d/blacklist
 blacklist dvb-usb-rtl28xxu.ko
