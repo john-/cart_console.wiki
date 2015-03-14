@@ -13,6 +13,9 @@ chmod g+s pub/
 
 /etc/sudoers.d/local "%operator        ALL=(ALL)       ALL"
 
+/etc/modprobe.d/blacklist
+blacklist dvb-usb-rtl28xxu.ko
+
 ##Per User
 for each user
 - useradd -m <username>
@@ -22,7 +25,7 @@ for each user
 - add <user> to group "operator"
 
 
-
+##Misc
 odroid temperature
 
 cat /sys/devices/virtual/hwmon/hwmon0/temp1_input
@@ -31,7 +34,7 @@ cat /sys/devices/virtual/thermal/thermal_zone0/temp # diff is * 1000 ?
 without case (idle): 38
 with case (idle): 43
 
-##wireless
+##Wireless
 
 getting rid of network-manager:
 apt-get purge network-manager
@@ -53,12 +56,12 @@ iface wlan0 inet dhcp
 
 ctrl_interface=DIR=/var/run/wpa_supplicant
 
-network={
-        ssid="the ssid"
-        scan_ssid=1
-        key_mgmt=WPA-PSK
-        psk=<use wpa_passphrase to generate>
-}
+    network={
+            ssid="the ssid"
+            scan_ssid=1
+            key_mgmt=WPA-PSK
+            psk=<use wpa_passphrase to generate>
+    }
 
 the rest of wireless section is for reference and not needed
 
@@ -109,9 +112,10 @@ git checkout multi-file
 build % cmake ../ -DINSTALL_UDEV_RULES=ON
 apt-get install libdbix-connector-perl
 
+###rtl_fm-scanner
 sqlite
 
-cpan
+from cpan:
 Mojolicious
 Mojolicious::Plugin::RenderFile
 Mojolicious::Plugin::CORS
@@ -120,8 +124,6 @@ DBD::SQLite
 git clone git@github.com:john-/rtl_fm-scanner.git
 cp freqs.db to data dir
 
-/etc/modprobe.d/blacklist
-blacklist dvb-usb-rtl28xxu.ko
 
 git@github.com:john-/cart_console.git
 change urls
