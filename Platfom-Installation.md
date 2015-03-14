@@ -34,6 +34,8 @@ cat /sys/devices/virtual/thermal/thermal_zone0/temp # diff is * 1000 ?
 without case (idle): 38
 with case (idle): 43
 
+For 1-wire: http://odroid.com/dokuwiki/doku.php?id=en:c1_hardware_1w
+
 ##Wireless
 
 getting rid of network-manager:
