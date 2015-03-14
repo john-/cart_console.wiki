@@ -1,10 +1,18 @@
 #Odroid
 
+##One Time Changes
 Changed hostname
 apt-get zsh
 
 dpkg-reconfigure tzdata
 
+
+"# mkdir /home/pub"
+chgrp operator pub
+chmod 775 pub/
+chmod g+s pub/
+
+##Per User
 for each user
 - useradd -m <username>
 - su <username>
@@ -13,10 +21,6 @@ for each user
 
 add <user> to group operator
 
-# mkdir /home/pub
-chgrp operator pub
-chmod 775 pub/
-chmod g+s pub/
 
 
 
