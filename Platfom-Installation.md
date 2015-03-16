@@ -132,9 +132,9 @@ change urls
 install/configure nginx
 copy jquery locally:
 
-http://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css
-http://code.jquery.com/jquery-1.11.2.js
-http://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.js
+    http://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css
+    http://code.jquery.com/jquery-1.11.2.js
+    http://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.js
 
 #laptop
 
