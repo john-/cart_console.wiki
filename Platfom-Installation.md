@@ -81,8 +81,8 @@ eth0  ip6tnl0  lo  sit0  wlan0
 before messing with network config:
 
 ps ax | grep network
-  978 ?        S      0:00 /sbin/dhclient -d -sf /usr/lib/NetworkManager/nm-dhcp-client.action -pf /run/sendsigs.omit.d/network-manager.dhclient-eth0.pid -lf /var/lib/NetworkManager/dhclient-d08fb60c-3822-4045-a112-c48592ef7eba-eth0.lease -cf /var/lib/NetworkManager/dhclient-eth0.conf eth0
-  981 ?        S      0:00 /usr/sbin/dnsmasq --no-resolv --keep-in-foreground --no-hosts --bind-interfaces --pid-file=/run/sendsigs.omit.d/network-manager.dnsmasq.pid --listen-address=127.0.1.1 --conf-file=/var/run/NetworkManager/dnsmasq.conf --cache-size=0 --proxy-dnssec --enable-dbus=org.freedesktop.NetworkManager.dnsmasq --conf-dir=/etc/NetworkManager/dnsmasq.d
+    978 ?        S      0:00 /sbin/dhclient -d -sf /usr/lib/NetworkManager/nm-dhcp-client.action -pf /run/sendsigs.omit.d/network-manager.dhclient-eth0.pid -lf /var/lib/NetworkManager/dhclient-d08fb60c-3822-4045-a112-c48592ef7eba-eth0.lease -cf /var/lib/NetworkManager/dhclient-eth0.conf eth0
+    981 ?        S      0:00 /usr/sbin/dnsmasq --no-resolv --keep-in-foreground --no-hosts --bind-interfaces --pid-file=/run/sendsigs.omit.d/network-manager.dnsmasq.pid --listen-address=127.0.1.1 --conf-file=/var/run/NetworkManager/dnsmasq.conf --cache-size=0 --proxy-dnssec --enable-dbus=org.freedesktop.NetworkManager.dnsmasq --conf-dir=/etc/NetworkManager/dnsmasq.d
 
 added /etc/network/interfaces.d/wlan0:
 
@@ -100,7 +100,7 @@ update-rc.d -f networking remove     # added it back in after this
 
 
 
-I had to disable serial council because apparently without interface plugged in there is bash process that consumes 100% cpu
+I had to disable serial console because apparently without interface plugged in there is bash process that consumes 100% cpu
 to get serial console edit /media/boot/boot.ini  (both tty0 only.  I serial console was flaky/unworkable with both)
 
 ##Package Installation
