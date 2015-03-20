@@ -126,6 +126,8 @@ DBD::SQLite
 git clone git@github.com:john-/rtl_fm-scanner.git
 cp freqs.db to data dir
 
+git clone git@github.com:john-/leaderboard.git
+
 git@github.com:john-/cart_console.git
 change urls
 
