@@ -121,6 +121,8 @@ from cpan:
 Mojolicious
 Mojolicious::Plugin::RenderFile
 Mojolicious::Plugin::CORS
+Mojolicious::Plugin::ForkCall
+
 DBD::SQLite
 
 git clone git@github.com:john-/rtl_fm-scanner.git
