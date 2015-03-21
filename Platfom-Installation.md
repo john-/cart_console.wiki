@@ -45,6 +45,7 @@ libkmod: ERROR ../libkmod/libkmod-config.c:686 kmod_config_parse: /etc/modprobe.
 oring bad line starting with 'wire'
 
 (module does load)
+
 cd /sys/bus/w1/devices/28-000005312ab2
 
 cat w1_slave
