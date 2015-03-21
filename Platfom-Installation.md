@@ -26,7 +26,7 @@ for each user
 
 
 ##Misc
-odroid temperature
+###odroid temperature
 
 cat /sys/devices/virtual/hwmon/hwmon0/temp1_input
 cat /sys/devices/virtual/thermal/thermal_zone0/temp # diff is * 1000 ?
@@ -34,7 +34,22 @@ cat /sys/devices/virtual/thermal/thermal_zone0/temp # diff is * 1000 ?
 without case (idle): 38
 with case (idle): 43
 
+###1-wire
 For 1-wire: http://odroid.com/dokuwiki/doku.php?id=en:c1_hardware_1w
+
+cart1 ~% sudo modprobe w1-therm
+[sudo] password for johna:
+libkmod: ERROR ../libkmod/libkmod-config.c:686 kmod_config_parse: /etc/modprobe.d/w1_gpio.conf line 1: ign
+oring bad line starting with 'w1_gpio'
+libkmod: ERROR ../libkmod/libkmod-config.c:686 kmod_config_parse: /etc/modprobe.d/w1_gpio.conf line 2: ign
+oring bad line starting with 'wire'
+
+(module does load)
+cd /sys/bus/w1/devices/28-000005312ab2
+
+cat w1_slave
+75 01 4b 46 7f ff 0b 10 78 : crc=78 YES
+75 01 4b 46 7f ff 0b 10 78 t=23312
 
 ##Wireless
 
