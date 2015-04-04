@@ -55,7 +55,9 @@ cat w1_slave
 ##Wireless
 
 getting rid of network-manager:
+
 apt-get purge network-manager
+
 The following packages will be REMOVED:
   lubuntu-desktop* network-manager* network-manager-gnome*
 
@@ -79,6 +81,7 @@ ctrl_interface=DIR=/var/run/wpa_supplicant
             scan_ssid=1
             key_mgmt=WPA-PSK
             psk=<use wpa_passphrase to generate>
+            disabled=0
     }
 
 the rest of wireless section is for reference and not needed
