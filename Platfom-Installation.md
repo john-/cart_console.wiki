@@ -160,6 +160,7 @@ copy jquery locally:
     http://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.js
 
 /etc/init/rtl_fm-scanner.conf:
+
     chdir /home/pub/rtl_fm-scanner/bin
 
     # When to start the service
