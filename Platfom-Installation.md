@@ -159,6 +159,22 @@ copy jquery locally:
     http://code.jquery.com/jquery-1.11.2.js
     http://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.js
 
+/etc/init/rtl_fm-scanner.conf:
+    chdir /home/pub/rtl_fm-scanner/bin
+
+    # When to start the service
+    start on runlevel [2345]
+
+    # When to stop the service
+    stop on runlevel [016]
+
+    # Automatically restart process if crashed
+    respawn
+
+    exec /home/pub/rtl_fm-scanner/bin/rtl_fm-scanner daemon
+##start/stop services
+service rtl_fm-scanner stop
+
 #laptop
 
 when ttl-usb cable is plugged in:
