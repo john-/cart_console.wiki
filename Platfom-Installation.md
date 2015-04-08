@@ -52,6 +52,11 @@ cat w1_slave
 75 01 4b 46 7f ff 0b 10 78 : crc=78 YES
 75 01 4b 46 7f ff 0b 10 78 t=23312
 
+##gps
+
+lsusb: 
+    Bus 001 Device 005: ID 10c4:ea60 Cygnal Integrated Products, Inc. CP210x UART Bridge / myAVR mySmartUSB light
+
 ##Wireless
 
 getting rid of network-manager:
