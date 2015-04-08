@@ -54,7 +54,8 @@ cat w1_slave
 
 ##gps
 
-lsusb: 
+lsusb:
+
     Bus 001 Device 005: ID 10c4:ea60 Cygnal Integrated Products, Inc. CP210x UART Bridge / myAVR mySmartUSB light
 
 ##Wireless
