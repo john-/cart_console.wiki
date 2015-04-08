@@ -173,6 +173,12 @@ copy jquery locally:
     respawn
 
     exec /home/pub/rtl_fm-scanner/bin/rtl_fm-scanner daemon
+
+###swift
+
+- Download voice from cepstral.com
+- sudo swift --reg-voice  --license-key <key>
+
 ##start/stop services
 service rtl_fm-scanner stop
 
