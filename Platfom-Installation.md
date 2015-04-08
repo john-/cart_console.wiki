@@ -177,7 +177,7 @@ copy jquery locally:
 ###swift
 
 - Download voice from cepstral.com
-- sudo swift --reg-voice  --license-key <key>
+- sudo swift --reg-voice  --license-key "<key>"
 
 ##start/stop services
 service rtl_fm-scanner stop
