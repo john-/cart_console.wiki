@@ -58,6 +58,11 @@ lsusb:
 
     Bus 001 Device 005: ID 10c4:ea60 Cygnal Integrated Products, Inc. CP210x UART Bridge / myAVR mySmartUSB light
 
+/etc/udev/rules.d/gps.rules:
+
+    # gps dongle (Cygnal Integrated Products)
+    SUBSYSTEMS=="usb", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", MODE:="0666", NAME="gps"
+
 ##Wireless
 
 getting rid of network-manager:
