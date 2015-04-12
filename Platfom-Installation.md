@@ -44,7 +44,7 @@ cart1 ~% sudo modprobe w1-therm
 
 (module does load)
 
-cd /sys/bus/w1/devices/28-000005312ab2
+cd /sys/bus/w1/devices/28-000005308e73
 
 cat w1_slave
 75 01 4b 46 7f ff 0b 10 78 : crc=78 YES
