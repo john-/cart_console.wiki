@@ -183,6 +183,10 @@ copy jquery locally:
 
     exec /home/pub/rtl_fm-scanner/bin/rtl_fm-scanner daemon
 
+### leaderboard
+
+perl leaderboard daemon --listen "http://*:3001"
+
 ###swift
 
 - Download voice from cepstral.com
