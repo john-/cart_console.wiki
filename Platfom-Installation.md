@@ -185,7 +185,7 @@ copy jquery locally:
 
 ### leaderboard
 
-perl leaderboard daemon --listen "http://*:3001"
+/home/pub/leaderboard/bin/leaderboard daemon --listen "http://*:3001"
 
 ###swift
 
