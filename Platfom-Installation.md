@@ -50,6 +50,10 @@ cat w1_slave
 75 01 4b 46 7f ff 0b 10 78 : crc=78 YES
 75 01 4b 46 7f ff 0b 10 78 t=23312
 
+###current sensing
+
+[Offset sensor output to C1 ADC](http://www.allegromicro.com/en/Design-Center/Technical-Documents/Hall-Effect-Sensor-IC-Publications/Shifting-the-Offset-Voltage-of-Current-Sensors.aspx)
+
 ##gps
 
 lsusb:
