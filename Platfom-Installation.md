@@ -97,6 +97,8 @@ ctrl_interface=DIR=/var/run/wpa_supplicant
             disabled=0
     }
 
+[AP COnfig](http://forum.odroid.com/viewtopic.php?f=52&t=9102)
+
 the rest of wireless section is for reference and not needed
 
 ls /sys/class/net
