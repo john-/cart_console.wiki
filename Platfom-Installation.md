@@ -99,6 +99,8 @@ ctrl_interface=DIR=/var/run/wpa_supplicant
 
 [AP Config](http://forum.odroid.com/viewtopic.php?f=52&t=9102)
 
+Added a /etc/init/hostapd.conf
+
 the rest of wireless section is for reference and not needed
 
 ls /sys/class/net
