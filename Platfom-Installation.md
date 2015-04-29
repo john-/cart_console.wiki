@@ -53,6 +53,7 @@ cat w1_slave
 ###current sensing
 
 [Offset sensor output to C1 ADC](http://www.allegromicro.com/en/Design-Center/Technical-Documents/Hall-Effect-Sensor-IC-Publications/Shifting-the-Offset-Voltage-of-Current-Sensors.aspx)
+
 [Op Amp](http://www.mouser.com/ds/2/405/sbos099c-92750.pdf)
 ##gps
 
