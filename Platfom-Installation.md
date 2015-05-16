@@ -37,6 +37,8 @@ with case (idle): 43
 ###1-wire
 For 1-wire: http://odroid.com/dokuwiki/doku.php?id=en:c1_hardware_1w
 
+Added w1-therm to /etc/modprobe.d/w1_gpio.conf
+
 cart1 ~% sudo modprobe w1-therm
 
     libkmod: ERROR ../libkmod/libkmod-config.c:686 kmod_config_parse: /etc/modprobe.d/w1_gpio.conf line 1: ignoring bad line starting with 'w1_gpio'
