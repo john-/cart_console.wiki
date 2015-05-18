@@ -70,6 +70,7 @@ lsusb:
     # gps dongle (Cygnal Integrated Products)
     SUBSYSTEMS=="usb", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", MODE:="0666", NAME="gps"
 
+gpsd needs to start after ntpd otherwise year defaults to 1995.  Make USBAUTO="false" in /etc/default/gpsd
 ##Wireless
 
 getting rid of network-manager:
