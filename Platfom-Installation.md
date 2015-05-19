@@ -70,6 +70,7 @@ lsusb:
     # gps dongle (Cygnal Integrated Products)
     SUBSYSTEMS=="usb", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", MODE:="0666", NAME="gps"
 
+The change to USBAUTO did not work (tried to start gpsd via crontab @reboot entry).  I need to hack /etc/init.d/gpsd to temp set date before starting gpsd.
 gpsd needs to start after ntpd otherwise year defaults to 1995.  Make USBAUTO="false" in /etc/default/gpsd
 ##Wireless
 
