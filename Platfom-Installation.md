@@ -202,6 +202,9 @@ copy jquery locally:
 
 /home/pub/leaderboard/bin/leaderboard daemon --listen "http://*:3001"
 
+###data_gather
+
+Mojo::Pg
 ###swift
 
 - Download voice from cepstral.com
