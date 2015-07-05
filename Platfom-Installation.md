@@ -254,6 +254,10 @@ sudo screen -t 'ttyUSB0 115200 8n1' /dev/ttyUSB0 115200,-ixoff,-ixon
 
 cmake ../ -DENABLE_FCD=OFF    # otherwise gqrx does not compile
 
+could not import python packages so:
+
+export  PYTHONPATH=/usr/local/lib64/python2.7/site-packages
+
 ##gqrx
 
 export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/usr/local/lib64/pkgconfigexport PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/usr/local/lib64/pkgconfig
