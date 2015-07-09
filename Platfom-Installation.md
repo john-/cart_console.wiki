@@ -273,3 +273,9 @@ pwd
 cp rtlsdr_source.xml osmosdr_source.xml osmosdr_sink.xml /usr/share/gnuradio/grc/blocks/
 
 after upgrade to fedora 22 I had to recompile gnuradio for boost to be recognized
+
+##Tablet Config
+
+By default user gesture is required for autoplay.  Disable it:
+
+http://android.stackexchange.com/questions/59134/enable-autoplay-html5-video-in-chrome
