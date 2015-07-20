@@ -250,6 +250,10 @@ sudo screen -t 'ttyUSB0 115200 8n1' /dev/ttyUSB0 115200,-ixoff,-ixon
 2. create plugdev group
 3. add user to plugdev group
 
+##gnuradio
+
+install: swift cppunit python-cheetah swig numpy python-devel qt-devel python-lxml
+
 ##gr-osmosdr
 
 install:  boost, boost-devel
