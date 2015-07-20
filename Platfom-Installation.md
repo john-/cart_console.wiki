@@ -252,6 +252,8 @@ sudo screen -t 'ttyUSB0 115200 8n1' /dev/ttyUSB0 115200,-ixoff,-ixon
 
 ##gr-osmosdr
 
+install:  boost
+
 cmake ../ -DENABLE_FCD=OFF    # otherwise gqrx does not compile
 
 could not import python packages so:
