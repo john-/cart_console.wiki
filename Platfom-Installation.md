@@ -252,7 +252,7 @@ sudo screen -t 'ttyUSB0 115200 8n1' /dev/ttyUSB0 115200,-ixoff,-ixon
 
 ##gr-osmosdr
 
-install:  boost
+install:  boost, boost-devel
 
 cmake ../ -DENABLE_FCD=OFF    # otherwise gqrx does not compile
 
