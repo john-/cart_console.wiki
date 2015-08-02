@@ -289,3 +289,7 @@ after upgrade to fedora 22 I had to recompile gnuradio for boost to be recognize
 By default user gesture is required for autoplay.  Disable it:
 
 http://android.stackexchange.com/questions/59134/enable-autoplay-html5-video-in-chrome
+
+##Laptop Suspend/Resume
+
+If immediate resume after suspend rmmod *-3d modules and/or /usr/sbin/pm-suspend once?
