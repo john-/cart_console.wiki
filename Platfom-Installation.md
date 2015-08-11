@@ -254,10 +254,6 @@ sudo screen -t 'ttyUSB0 115200 8n1' /dev/ttyUSB0 115200,-ixoff,-ixon
 
 install: swift cppunit cppunit-devel python-cheetah swig numpy python-devel qt-devel python-lxml fftw fftw-devel alsa-lib-devel
 
-May want to look at uing volk.  For git version did this:
-
-cmake ../ -DENABLE_INTERNAL_VOLK=OFF
-
 to execute gnuradio-companion:
 
 export LD_LIBRARY_PATH=/usr/local/lib:/usr/local/lib64:$LD_LIBRARY_PATH
