@@ -217,6 +217,8 @@ echo manual | sudo tee /etc/init/rtl_fm-scanner.override
 
 sudo rm /etc/init/rtl_fm-scanner.override
 
+data_gather, heatmap_script, rtl_fm-scanner
+
 #laptop
 
 when ttl-usb cable is plugged in:
