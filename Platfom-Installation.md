@@ -210,8 +210,11 @@ Mojo::Pg
 - Download voice from cepstral.com
 - sudo swift --reg-voice  --license-key TheKey
 
-##start/stop services
+##start/stop/disable/enable services
 service rtl_fm-scanner stop
+
+echo manual | sudo tee /etc/init/rtl_fm-scanner.override
+sudo rm /etc/init/rtl_fm-scanner.override
 
 #laptop
 
