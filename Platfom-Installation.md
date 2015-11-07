@@ -260,7 +260,7 @@ sudo screen -t 'ttyUSB0 115200 8n1' /dev/ttyUSB0 115200,-ixoff,-ixon
 
 install: swift cppunit cppunit-devel python-cheetah swig numpy python-devel qt-devel python-lxml fftw fftw-devel alsa-lib-devel
 
-cart: swift libcppunit-dev python-cheetah swig python-numpy python-dev python-lxml fftw-dev libasound2
+cart: swift libcppunit-dev python-cheetah swig python-numpy python-dev python-lxml fftw-dev libasound2 apt-get install libboost-all-dev
 
 to execute gnuradio-companion:
 
