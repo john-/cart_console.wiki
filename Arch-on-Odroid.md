@@ -9,3 +9,7 @@ for each user
 - useradd -m username
 - passwd username
 - chsh username
+
+##Software
+
+- pacman -S hackrf
