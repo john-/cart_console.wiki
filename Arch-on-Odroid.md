@@ -1,6 +1,7 @@
 #Odroid
 
 ##One Time Changes
+- # timedatectl set-timezone Zone/SubZone
 - pacman -Syu
 - hostname cart1
 - pacman -S zsh
