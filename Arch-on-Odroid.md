@@ -1,3 +1,9 @@
+#Odroid
+
+##One Time Changes
+hostname cart1
+pacman -S zsh
+
 ##Per User
 for each user
 - useradd -m username
