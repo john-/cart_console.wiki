@@ -1,6 +1,7 @@
 #Odroid
 
 ##One Time Changes
+- pacman -Syu
 - hostname cart1
 - pacman -S zsh
 
