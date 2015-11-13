@@ -11,6 +11,8 @@
 - chmod 775 pub/
 - chmod g+s pub/
 
+- /etc/sudoers.d/local "%users ALL=(ALL) ALL"
+
 ##Per User
 for each user
 - useradd -m username
