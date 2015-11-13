@@ -12,4 +12,4 @@ for each user
 
 ##Software
 
-- pacman -S hackrf
+- pacman -S hackrf gnuradio-osmosdr gnuradio
