@@ -23,3 +23,10 @@ for each user
 ##Software
 
 - pacman -S hackrf gnuradio-osmosdr gnuradio screen sudo
+
+##HackRF
+
+1. udev rules were created when installing hackrf from git
+2. create plugdev group
+3. add user to plugdev group
+4. create udev rules (see hackrf faq)
