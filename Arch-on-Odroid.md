@@ -16,6 +16,7 @@ for each user
 - useradd -m username
 - passwd username
 - chsh username
+- add to group "users"
 
 ##Software
 
