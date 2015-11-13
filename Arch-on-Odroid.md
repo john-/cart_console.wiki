@@ -7,7 +7,7 @@
 - pacman -S zsh
 
 - mkdir /home/pub
-- chgrp operator pub
+- chgrp users pub
 - chmod 775 pub/
 - chmod g+s pub/
 
