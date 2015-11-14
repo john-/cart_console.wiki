@@ -21,11 +21,12 @@ Do stuff as root
     /etc/sudoers.d/local "%users ALL=(ALL) ALL"
 
 Perl
+
     pacman -S  core/make perl-cpanplus-dist-arch
     setupdistarch
     cpanp i Mojolicious
 
-- Note:  Do not run cpanp as root it will error out
+Note:  Do not run cpanp as root it will error out
 
 
 ##Per User
