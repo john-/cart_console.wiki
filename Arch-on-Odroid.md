@@ -30,15 +30,17 @@ Note:  Do not run cpanp as root it will error out
 
 
 ##Per User
+
 for each user
-- useradd -m username
-- passwd username
-- chsh username
-- add to group "users"
+
+    useradd -m username
+    passwd username
+    chsh username
+    add to group "users"
 
 ##Software
 
-- pacman -S hackrf gnuradio-osmosdr gnuradio screen sudo
+    pacman -S hackrf gnuradio-osmosdr gnuradio screen sudo
 
 ##HackRF
 
