@@ -3,12 +3,11 @@
 ##One Time Changes
 
 Some basics
-
 >
-   timedatectl set-timezone Zone/SubZone
-   pacman -Syu
-   hostname cart1
-   pacman -S zsh
+    timedatectl set-timezone Zone/SubZone
+    pacman -Syu
+    hostname cart1
+    pacman -S zsh
 
 Location to put stuff
 >
