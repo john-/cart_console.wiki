@@ -1,11 +1,15 @@
 #Odroid
 
 ##One Time Changes
-- # timedatectl set-timezone Zone/SubZone
-- pacman -Syu
-- hostname cart1
-- pacman -S zsh
 
+Some basics
+>
+timedatectl set-timezone Zone/SubZone
+pacman -Syu
+hostname cart1
+pacman -S zsh
+
+Location to put stuff
 >
     mkdir /home/pub
     chgrp users pub
