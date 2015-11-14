@@ -25,7 +25,7 @@ for each user
 
 ##Software
 
-- pacman -S hackrf gnuradio-osmosdr gnuradio screen sudo
+- pacman -S hackrf gnuradio-osmosdr gnuradio screen sudo core/make
 
 ##HackRF
 
