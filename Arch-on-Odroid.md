@@ -15,6 +15,7 @@
 
 - pacman -S  core/make perl-cpanplus-dist-arch
 - # setupdistarch
+- Note:  Do not run cpanp as root it will error out
 
 ##Per User
 for each user
