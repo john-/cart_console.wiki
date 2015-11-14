@@ -16,12 +16,17 @@ Location to put stuff
     chmod 775 pub/
     chmod g+s pub/
 
+Do stuff as root
+
     /etc/sudoers.d/local "%users ALL=(ALL) ALL"
 
-- pacman -S  core/make perl-cpanplus-dist-arch
-- # setupdistarch
+Perl
+    pacman -S  core/make perl-cpanplus-dist-arch
+    setupdistarch
+    cpanp i Mojolicious
+
 - Note:  Do not run cpanp as root it will error out
-- cpanp i Mojolicious
+
 
 ##Per User
 for each user
