@@ -10,7 +10,7 @@ Some basics
     pacman -S zsh
 
 Location to put stuff
->
+
     mkdir /home/pub
     chgrp users pub
     chmod 775 pub/
