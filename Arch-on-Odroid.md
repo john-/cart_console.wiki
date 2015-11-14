@@ -44,7 +44,6 @@ for each user
 
 ##HackRF
 
-1. udev rules were created when installing hackrf from git
-2. create plugdev group
-3. add user to plugdev group
-4. create udev rules (see hackrf faq)
+1. create plugdev group
+2. add user to plugdev group
+3. create udev rules (see hackrf faq)
