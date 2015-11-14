@@ -13,6 +13,9 @@
 
 - /etc/sudoers.d/local "%users ALL=(ALL) ALL"
 
+- pacman -S perl-cpanplus-dist-arch
+- # setupdistarch
+
 ##Per User
 for each user
 - useradd -m username
