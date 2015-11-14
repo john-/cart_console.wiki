@@ -13,7 +13,7 @@
 
 - /etc/sudoers.d/local "%users ALL=(ALL) ALL"
 
-- pacman -S perl-cpanplus-dist-arch
+- pacman -S  core/make perl-cpanplus-dist-arch
 - # setupdistarch
 
 ##Per User
@@ -25,7 +25,7 @@ for each user
 
 ##Software
 
-- pacman -S hackrf gnuradio-osmosdr gnuradio screen sudo core/make
+- pacman -S hackrf gnuradio-osmosdr gnuradio screen sudo
 
 ##HackRF
 
