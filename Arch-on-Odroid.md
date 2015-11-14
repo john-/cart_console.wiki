@@ -16,7 +16,7 @@ Location to put stuff
     chmod 775 pub/
     chmod g+s pub/
 
-- /etc/sudoers.d/local "%users ALL=(ALL) ALL"
+    /etc/sudoers.d/local "%users ALL=(ALL) ALL"
 
 - pacman -S  core/make perl-cpanplus-dist-arch
 - # setupdistarch
