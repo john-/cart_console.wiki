@@ -6,11 +6,11 @@
 - hostname cart1
 - pacman -S zsh
 
->     mkdir /home/pub
-    chgrp users pub
-
-- chmod 775 pub/
-- chmod g+s pub/
+>
+mkdir /home/pub
+chgrp users pub
+chmod 775 pub/
+chmod g+s pub/
 
 - /etc/sudoers.d/local "%users ALL=(ALL) ALL"
 
