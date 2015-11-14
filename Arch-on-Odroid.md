@@ -16,6 +16,7 @@
 - pacman -S  core/make perl-cpanplus-dist-arch
 - # setupdistarch
 - Note:  Do not run cpanp as root it will error out
+- cpanp i Mojolicious
 
 ##Per User
 for each user
