@@ -36,7 +36,7 @@ for each user
     useradd -m username
     passwd username
     chsh username
-    add to group "users"
+    usermod -aG users plugdev username
 
 ##Software
 
