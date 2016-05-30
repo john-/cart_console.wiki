@@ -81,7 +81,7 @@ Note:  Do not run cpanp as root it will error out
 
 from https://wiki.archlinux.org/index.php/nginx, see Managing server entries.
 
-create file /etc/nginx/servers-available/cart:
+create file /etc/nginx/servers-available/[cart](https://raw.githubusercontent.com/wiki/john-/cart_console/cart):
 
 ln -s /etc/nginx/servers-available/cart /etc/nginx/servers-enabled/cart
 
