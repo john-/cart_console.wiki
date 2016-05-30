@@ -9,7 +9,7 @@ Some basics
     hostnamectl set-hostname <hostname>
     hostname cart1
     pacman -S zsh emacs
-    pacman -S hackrf gnuradio-osmosdr gnuradio screen sudo
+    pacman -S hackrf gnuradio-osmosdr gnuradio screen sudo git
     groupadd plugdev # for Hack RF
 
 Location to put stuff
