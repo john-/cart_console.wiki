@@ -9,7 +9,8 @@ Some basics
     hostnamectl set-hostname <hostname>
     hostname cart1
     pacman -S zsh emacs
-    pacman -S hackrf gnuradio-osmosdr gnuradio screen sudo git nginx
+    # ham2mon seems to requires python2 and not 3
+    pacman -S hackrf gnuradio-osmosdr gnuradio screen sudo git nginx wget python2
     groupadd plugdev # for Hack RF
 
 Location to put stuff
@@ -73,6 +74,7 @@ cpanplus-dist-arch is now giving mkpkg --asroot errors.
 perl attempt number two:
 
     sudo pacman -Sy base-devel   # needed as some modules have c code to compile
+    pacman -S perl-cpanplus-dist-arch
     cpanp i <modules>
 
 Note:  Do not run cpanp as root it will error out
@@ -83,7 +85,31 @@ from https://wiki.archlinux.org/index.php/nginx, see Managing server entries.
 
 create file /etc/nginx/servers-available/[cart](https://raw.githubusercontent.com/wiki/john-/cart_console/cart):
 
-ln -s /etc/nginx/servers-available/cart /etc/nginx/servers-enabled/cart
+    mkdir /usr/share/nginx/{cart_console,heatmaps,jquery}
+
+add to end of /etc/nginx/nginx.conf http block:
+
+    include servers-enabled/*;
+
+create file /usr/share/nginx/html/[index.html](https://raw.githubusercontent.com/wiki/john-/cart_console/index.html):
+
+cart_console:
+
+    ln -s /home/pub/cart_console/bin/main.html /usr/share/nginx/cart_console/main.html
+
+jquery:
+
+    cd /usr/share/nginx/jquery
+    wget http://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css
+    wget http://code.jquery.com/jquery-1.11.2.js
+    wget http://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.js
+
+server:
+
+    ln -s /etc/nginx/servers-available/cart /etc/nginx/servers-enabled/cart
+    systemctl start nginx
+    systemctl enable nginx
+
 
 ##HackRF
 
@@ -95,7 +121,7 @@ ln -s /etc/nginx/servers-available/cart /etc/nginx/servers-enabled/cart
 
 ###rtl_fm-scanner:
 
-    cpanp i Mojo::Pg Mojo::IOLoop::ForkCall Mojolicious::Plugin::RenderFile Mojolicious::Plugin::CORS Linux::Inotify2 EV AnyEvent
+    cpanp i Mojolicious DBD::Pg Mojo::Pg Mojo::IOLoop::ForkCall Mojolicious::Plugin::RenderFile Mojolicious::Plugin::CORS Linux::Inotify2 EV AnyEvent
 
 /etc/systemd/system/rtl_fm-scanner.service
 
