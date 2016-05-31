@@ -123,16 +123,7 @@ server:
 
     cpanp i Mojolicious DBD::Pg Mojo::Pg Mojo::IOLoop::ForkCall Mojolicious::Plugin::RenderFile Mojolicious::Plugin::CORS Linux::Inotify2 EV AnyEvent
 
-/etc/systemd/system/rtl_fm-scanner.service
-
-    [Unit]
-    Description=Radio scanner (rtl_fm-scanner)
-
-    [Service]
-    ExecStart=/usr/bin/site_perl/morbo /home/pub/rtl_fm-scanner/bin/rtl_fm-scanner
-
-    [Install]
-    WantedBy=multi-user.target
+create file /etc/systemd/system/[rtl_fm-scanner.service](https://raw.githubusercontent.com/wiki/john-/cart_console/rtl_fm-scanner.service)
 
 ###ham2mon
 

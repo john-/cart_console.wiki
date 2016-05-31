@@ -1,0 +1,8 @@
+[Unit]
+    Description=Radio scanner (rtl_fm-scanner)
+
+[Service]
+    ExecStart=/usr/bin/site_perl/morbo /home/pub/rtl_fm-scanner/bin/rtl_fm-scanner
+
+[Install]
+    WantedBy=multi-user.target
