@@ -1,0 +1,12 @@
+[Unit]
+Description=ham2mon in screen session (ham2mon)
+
+[Service]
+Type=forking
+User=XXXXX
+ExecStart=/usr/bin/screen -dmS scanner /usr/local/bin/ham2mon_start
+ExecStop=/usr/bin/killall -w -s 2 scanner
+WorkingDirectory=/home/pub/ham2mon/apps
+
+[Install]
+WantedBy=multi-user.target

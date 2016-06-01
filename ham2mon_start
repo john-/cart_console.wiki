@@ -1,0 +1,3 @@
+#!/usr/bin/bash
+
+python2 /home/pub/ham2mon/apps/ham2mon.py -a "file=/home/pub/spectrum_dumps/gqrx_20150809_205946_465500000_1000000_fc.raw,rate=1E6,repeat=false,throttle=true,freq=465.5E6" -r 1E6 -w -m -b 16 ; /usr/bin/bash

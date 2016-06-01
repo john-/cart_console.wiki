@@ -33,8 +33,8 @@ Do stuff as root
 
 ##Wireless
 
-    pacman -S iw wpa_supplicant
-    # config /etc/wpa_supplicant/wpa_supplicant.conf
+    pacman -S iw wpa_supplicant dhcpcd
+    # config /etc/wpa_supplicant/wpa_supplicant-wlan0.conf
     # do not enable any wpa_supplicant services otherwise dhcpcd hooks will not work
 
     # looks like eth0 needs to be unplugged for routing or something to work.
@@ -127,7 +127,6 @@ create file /etc/systemd/system/[rtl_fm-scanner.service](https://raw.githubuserc
 
 ###ham2mon
 
-Start in a screen session:
-
-    screen -dmS scanner /home/pub/ham2mon/apps/ham2mon.py -a "file=/home/pub/spectrum_dumps/gqrx_20150809_205946_465500000_1000000_fc.raw,rate=1E6,repeat=false,throttle=true,freq=465.5E6" -r 1E6 -w -m -b 16
+create file /etc/systemd/system/[ham2mon.service](https://raw.githubusercontent.com/wiki/john-/cart_console/ham2mon.service)
+create file /usr/local/bin/[ham2mon_start](https://raw.githubusercontent.com/wiki/john-/cart_console/ham2mon_start)
 
