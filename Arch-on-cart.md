@@ -22,6 +22,8 @@ Location to put stuff
 
 Do stuff as root
 
+    create file /etc/sudoers.d/[local](https://raw.githubusercontent.com/wiki/john-/cart_console/local):
+
     /etc/sudoers.d/local "%users ALL=(ALL) ALL"
 
 ##Per User
