@@ -1,0 +1,8 @@
+[Unit]
+    Description=Gather data service (data_gather)
+
+[Service]
+    ExecStart=/home/pub/data_gather/bin/data_gather daemon --listen "http://*:3002"
+
+[Install]
+    WantedBy=multi-user.target

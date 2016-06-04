@@ -66,6 +66,19 @@ Do stuff as root
     sudo su - postgres
     psql -f /home/pub/backups/backup_cart1.sql postgres
 
+#GPS
+
+lsusb:
+    Bus 001 Device 003: ID 10c4:ea60 Cygnal Integrated Products, Inc. CP210x UART Bridge / myAVR mySmartUSB light
+
+create file /etc/udev/rules.d/[gps.rules](https://raw.githubusercontent.com/wiki/john-/cart_console/gps.rules):
+
+This should create /dev/gps0
+
+    pacman -S gpsd
+    systemctl start gpsd.service
+    systemctl enable gpsd.service
+
 ###Perl
 
 cpanplus-dist-arch is now giving mkpkg --asroot errors.
@@ -129,6 +142,16 @@ server:
 create file /etc/systemd/system/[rtl_fm-scanner.service](https://raw.githubusercontent.com/wiki/john-/cart_console/rtl_fm-scanner.service)
 
     systemctl start rtl_fm-scanner
+
+###data_gather:
+
+    cpanp i Statistics::Basic
+
+create file /etc/systemd/system/[data_gather.service](https://raw.githubusercontent.com/wiki/john-/cart_console/data_gather.service)
+
+    systemctl start data_gather
+
+See config file for hardware locations.   The 1wire modules loaded on their own (w1_gpio,w1_therm).
 
 ###tail_log
 
