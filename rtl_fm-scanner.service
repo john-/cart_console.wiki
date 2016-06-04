@@ -2,7 +2,7 @@
     Description=Radio scanner (rtl_fm-scanner)
 
 [Service]
-    ExecStart=/usr/bin/site_perl/morbo /home/pub/rtl_fm-scanner/bin/rtl_fm-scanner
+    ExecStart=/home/pub/rtl_fm-scanner/bin/rtl_fm-scanner daemon --listen "http://*:3000"
 
 [Install]
     WantedBy=multi-user.target

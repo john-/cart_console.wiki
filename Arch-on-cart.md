@@ -39,6 +39,7 @@ Do stuff as root
 
     # looks like eth0 needs to be unplugged for routing or something to work.
     # using dhcpd hooks to start wpa_supplicant
+    ln -s /usr/share/dhcpcd/hooks/10-wpa_supplicant /usr/lib/dhcpcd/dhcpcd-hooks/
     systemctl start dhcpcd@wlan0.service
     systemctl enable dhcpcd@wlan0.service
     
@@ -124,6 +125,16 @@ server:
     cpanp i Mojolicious DBD::Pg Mojo::Pg Mojo::IOLoop::ForkCall Mojolicious::Plugin::RenderFile Mojolicious::Plugin::CORS Linux::Inotify2 EV AnyEvent
 
 create file /etc/systemd/system/[rtl_fm-scanner.service](https://raw.githubusercontent.com/wiki/john-/cart_console/rtl_fm-scanner.service)
+
+    systemctl start rtl_fm-scanner
+
+###tail_log
+
+    cpanp i Mojolicious::Plugin::Webtail
+
+create file /etc/systemd/system/[tail_log.service](https://raw.githubusercontent.com/wiki/john-/cart_console/tail_log.service)
+
+    systemctl start tail_log
 
 ###ham2mon
 

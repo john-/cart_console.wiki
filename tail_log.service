@@ -1,0 +1,8 @@
+[Unit]
+    Description=Cart admin stuff (tail_log)
+
+[Service]
+    ExecStart=/home/pub/tail_log/bin/tail_log daemon --listen "http://*:3005"
+
+[Install]
+    WantedBy=multi-user.target
