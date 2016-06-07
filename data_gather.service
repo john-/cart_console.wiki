@@ -1,5 +1,7 @@
 [Unit]
     Description=Gather data service (data_gather)
+    Requires=postgresql.service
+    After=postgresql.service
 
 [Service]
     ExecStart=/home/pub/data_gather/bin/data_gather daemon --listen "http://*:3002"

@@ -1,5 +1,7 @@
 [Unit]
     Description=Radio scanner (rtl_fm-scanner)
+    Requires=postgresql.service
+    After=postgresql.service
 
 [Service]
     ExecStart=/home/pub/rtl_fm-scanner/bin/rtl_fm-scanner daemon --listen "http://*:3000"
