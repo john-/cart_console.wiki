@@ -1,5 +1,5 @@
 %users ALL=(ALL) ALL
 
-Cmnd_Alias CART_ADMIN_CMDS = /usr/bin/systemctl restart rtl_fm-scanner, /usr/bin/systemctl restart data_gather, /usr/bin/systemctl restart heatmap_script, /usr/bin/systemctl restart tail_log, /usr/sbin/poweroff
+Cmnd_Alias CART_ADMIN_CMDS = /usr/bin/systemctl restart rtl_fm-scanner, /usr/bin/systemctl restart leaderboard, /usr/bin/systemctl restart data_gather, /usr/bin/systemctl restart heatmap_script, /usr/bin/systemctl restart tail_log, /usr/sbin/poweroff
 ALL      ALL = (ALL) NOPASSWD: CART_ADMIN_CMDS
 
