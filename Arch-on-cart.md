@@ -161,6 +161,10 @@ create file /etc/systemd/system/[tail_log.service](https://raw.githubusercontent
 
     systemctl start tail_log
 
+###leaderboard
+
+    cpanp i Text::CSV
+
 ###ham2mon
 
 create file /etc/systemd/system/[ham2mon.service](https://raw.githubusercontent.com/wiki/john-/cart_console/ham2mon.service)

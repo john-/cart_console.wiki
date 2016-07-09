@@ -5,6 +5,8 @@
 
 [Service]
     ExecStart=/home/pub/rtl_fm-scanner/bin/rtl_fm-scanner daemon --listen "http://*:3000"
+    RestartSec=2min
+    Restart=on-failure
 
 [Install]
     WantedBy=multi-user.target

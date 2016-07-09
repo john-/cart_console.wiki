@@ -1,10 +1,12 @@
 [Unit]
     Description=Gather data service (data_gather)
-    Requires=postgresql.service
+    Requires=postgresql.service gpsd.service
     After=postgresql.service
 
 [Service]
     ExecStart=/home/pub/data_gather/bin/data_gather daemon --listen "http://*:3002"
+    RestartSec=2min
+    Restart=on-failure
 
 [Install]
     WantedBy=multi-user.target
