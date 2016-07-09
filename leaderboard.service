@@ -1,0 +1,10 @@
+[Unit]
+    Description=Leaderboard (leaderboard)
+
+[Service]
+    ExecStart=/home/pub/leaderboard/bin/leaderboard daemon --listen "http://*:3001"
+    RestartSec=2min
+    Restart=on-failure
+
+[Install]
+    WantedBy=multi-user.target
