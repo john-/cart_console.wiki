@@ -16,6 +16,7 @@ Some basics
 Location to put stuff
 
     mkdir /home/pub
+    chdir /home/pub
     chgrp users pub
     chmod 775 pub/
     chmod g+s pub/
