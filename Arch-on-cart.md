@@ -32,7 +32,7 @@ create file /etc/sudoers.d/[local](https://raw.githubusercontent.com/wiki/john-/
     useradd -m username
     passwd username
     chsh username
-    usermod -aG users plugdev username
+    usermod -aG users,plugdev username
 
 ##Wireless
 
