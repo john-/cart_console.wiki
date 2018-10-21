@@ -19,7 +19,7 @@ With Airspy it looks like that it and gnuradio-osmosdr:
 
 https://github.com/airspy/airspyone_host#how-to-build-the-host-software-on-linux
 
-    sudo pacman -S build-essential cmake libusb pkgconfig
+    sudo pacman -S base-devel cmake libusb pkgconf
 
 Location to put stuff
 
