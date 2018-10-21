@@ -1,6 +1,6 @@
-#Odroid
+# Odroid
 
-##One Time Changes
+## One Time Changes
 
 Some basics
 
