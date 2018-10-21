@@ -24,7 +24,7 @@ https://github.com/airspy/airspyone_host#how-to-build-the-host-software-on-linux
 
 gr-osmosdr cmake
 
-cmake ../ -DENABLE_BLADERF=OFF
+    cmake ../ -DENABLE_BLADERF=OFF   # Blade support causes compile error
 
 Location to put stuff
 
