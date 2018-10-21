@@ -10,10 +10,15 @@ Some basics
     hostname cart1
     pacman -S zsh emacs
     # ham2mon seems to requires python2 and not 3
-    pacman -S hackrf gnuradio-osmosdr gnuradio screen sudo git nginx wget python2
+    pacman -S hackrf gnuradio screen sudo git nginx wget python2
     groupadd plugdev # for Hack RF
 
-Above shows gnuradio-osmosdr installaed via packages.   With Airspy it looks like that and airspy stuff needs to be installed from source.
+Airspy and gnuradio-osmosdr
+
+With Airspy it looks like that it and gnuradio-osmosdr:
+
+https://github.com/airspy/airspyone_host#how-to-build-the-host-software-on-linux
+
 
 Location to put stuff
 
