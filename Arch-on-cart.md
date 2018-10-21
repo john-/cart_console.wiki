@@ -13,6 +13,8 @@ Some basics
     pacman -S hackrf gnuradio-osmosdr gnuradio screen sudo git nginx wget python2
     groupadd plugdev # for Hack RF
 
+Above shows gnuradio-osmosdr installaed via packages.   With Airspy it looks like that and airspy stuff needs to be installed from source.
+
 Location to put stuff
 
     mkdir /home/pub
