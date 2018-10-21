@@ -20,7 +20,7 @@ With Airspy it looks like that it and gnuradio-osmosdr:
 https://github.com/airspy/airspyone_host#how-to-build-the-host-software-on-linux
 
     sudo pacman -S base-devel cmake libusb pkgconf
-    sudo pacman -S boost swig
+    sudo pacman -S boost swig cheetah
 
 gr-osmosdr cmake
 
