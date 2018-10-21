@@ -40,14 +40,14 @@ create file /etc/sudoers.d/[local](https://raw.githubusercontent.com/wiki/john-/
 
     /etc/sudoers.d/local "%users ALL=(ALL) ALL"
 
-##Per User
+## Per User
 
     useradd -m username
     passwd username
     chsh username
     usermod -aG users,plugdev username
 
-##Wireless
+## Wireless
 
     pacman -S iw wpa_supplicant dhcpcd
     # config /etc/wpa_supplicant/wpa_supplicant-wlan0.conf
@@ -72,7 +72,7 @@ create file /etc/sudoers.d/[local](https://raw.githubusercontent.com/wiki/john-/
     iw dev wlan0 link
 
 
-##Database
+## Database
 
     pacman -S postgresql
     https://wiki.archlinux.org/index.php/PostgreSQL   # initilize DB, etc
@@ -80,7 +80,7 @@ create file /etc/sudoers.d/[local](https://raw.githubusercontent.com/wiki/john-/
     sudo su - postgres
     psql -f /home/pub/backups/backup_cart1.sql postgres
 
-#GPS
+# GPS
 
 lsusb:
     Bus 001 Device 003: ID 10c4:ea60 Cygnal Integrated Products, Inc. CP210x UART Bridge / myAVR mySmartUSB light
@@ -93,7 +93,7 @@ This should create /dev/gps0
     systemctl start gpsd.service
     systemctl enable gpsd.service
 
-###Perl
+### Perl
 
 cpanplus-dist-arch is now giving mkpkg --asroot errors.
 
@@ -109,7 +109,7 @@ perl attempt number two:
 
 Note:  Do not run cpanp as root it will error out
 
-###nginx
+### nginx
 
 from https://wiki.archlinux.org/index.php/nginx, see Managing server entries.
 
@@ -141,15 +141,15 @@ server:
     systemctl enable nginx
 
 
-##HackRF
+## HackRF
 
 1. create plugdev group
 2. add user to plugdev group
 3. create udev rules (see hackrf faq)
 
-##Cart Services
+## Cart Services
 
-###rtl_fm-scanner:
+### rtl_fm-scanner:
 
     cpanp i Mojolicious DBD::Pg Mojo::Pg Mojo::IOLoop::ForkCall Mojolicious::Plugin::RenderFile Mojolicious::Plugin::CORS Linux::Inotify2 EV AnyEvent
 
@@ -157,7 +157,7 @@ create file /etc/systemd/system/[rtl_fm-scanner.service](https://raw.githubuserc
 
     systemctl start rtl_fm-scanner
 
-###data_gather:
+### data_gather:
 
     cpanp i Statistics::Basic
 
@@ -167,7 +167,7 @@ create file /etc/systemd/system/[data_gather.service](https://raw.githubusercont
 
 See config file for hardware locations.   The 1wire modules loaded on their own (w1_gpio,w1_therm).
 
-###tail_log
+### tail_log
 
     cpanp i Mojolicious::Plugin::Webtail
 
@@ -175,7 +175,7 @@ create file /etc/systemd/system/[tail_log.service](https://raw.githubusercontent
 
     systemctl start tail_log
 
-###leaderboard
+### leaderboard
 
     cpanp i Text::CSV
 
@@ -183,11 +183,11 @@ create file /etc/systemd/system/[leaderboard.service](https://raw.githubusercont
 
     systemctl start leaderboard
 
-###ham2mon
+### ham2mon
 
 create file /etc/systemd/system/[ham2mon.service](https://raw.githubusercontent.com/wiki/john-/cart_console/ham2mon.service)
 create file /usr/local/bin/[ham2mon_start](https://raw.githubusercontent.com/wiki/john-/cart_console/ham2mon_start)
 
-###cart_cli
+### cart_cli
 
     cpanp i Params::Util Params::Validate
