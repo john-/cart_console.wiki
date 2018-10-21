@@ -100,7 +100,7 @@ perl attempt number two:
 
     sudo pacman -Sy base-devel   # needed as some modules have c code to compile
     pacman -S perl-cpanplus-dist-arch
-    cpanp i <modules>
+    cpanp i DBI DBD::Pg
 
 Note:  Do not run cpanp as root it will error out
 
