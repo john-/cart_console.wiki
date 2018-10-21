@@ -100,7 +100,7 @@ perl attempt number two:
 
     sudo pacman -Sy base-devel   # needed as some modules have c code to compile
     pacman -S perl-cpanplus-dist-arch
-    cpanp i DBI DBD::Pg Linux::Inotify2 EV AnyEvent
+    cpanp i <modules>
 
 Note:  Do not run cpanp as root it will error out
 
@@ -183,3 +183,6 @@ create file /etc/systemd/system/[leaderboard.service](https://raw.githubusercont
 create file /etc/systemd/system/[ham2mon.service](https://raw.githubusercontent.com/wiki/john-/cart_console/ham2mon.service)
 create file /usr/local/bin/[ham2mon_start](https://raw.githubusercontent.com/wiki/john-/cart_console/ham2mon_start)
 
+###cart_cli
+
+    cpanp i Params::Util
