@@ -22,6 +22,10 @@ https://github.com/airspy/airspyone_host#how-to-build-the-host-software-on-linux
     sudo pacman -S base-devel cmake libusb pkgconf
     sudo pacman -S boost swig
 
+gr-osmosdr cmake
+
+cmake ../ -DENABLE_BLADERF=OFF
+
 Location to put stuff
 
     mkdir /home/pub
