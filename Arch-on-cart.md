@@ -201,4 +201,5 @@ The [power/telemetry/fan](https://github.com/john-/power_telemetry) board utiliz
 Modifications
 
 - changed [Device::Chip::Adapter::LinuxKernel](https://metacpan.org/source/SIMCOP/Device-Chip-Adapter-LinuxKernel-0.00001) by uncommenting this line:
+
     $self->{max_rate} = delete $args{max_bitrate}; # We're unable to affect this from userland it seems
