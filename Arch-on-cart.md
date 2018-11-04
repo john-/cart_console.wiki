@@ -215,8 +215,8 @@ changed [Device::Chip::INA219](https://metacpan.org/source/PEVANS/Device-Chip-IN
         $addr = oct $addr if $addr =~ m/^0/;
 
         return (
+            %params,    # pass the parameters along
             addr        => $addr,
             max_bitrate => 100E3,
-            %params,    # pass the parameters along
         );
     }
