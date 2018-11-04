@@ -191,3 +191,14 @@ create file /usr/local/bin/[ham2mon_start](https://raw.githubusercontent.com/wik
 ### cart_cli
 
     cpanp i Params::Util Params::Validate
+
+### I2C
+
+The [power/telemetry/fan](https://github.com/john-/power_telemetry) board utilizes I2C to gather data from sensors.
+
+    cpanp i Device::Chip::Adapter::LinuxKernel Device::Chip::INA219 # other modules may be needed
+
+Modifications
+
+- changed [Device::Chip::Adapter::LinuxKernel](https://metacpan.org/source/SIMCOP/Device-Chip-Adapter-LinuxKernel-0.00001) by uncommenting this line:
+    $self->{max_rate} = delete $args{max_bitrate}; # We're unable to affect this from userland it seems
