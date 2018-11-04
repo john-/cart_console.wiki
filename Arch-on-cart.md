@@ -200,6 +200,23 @@ The [power/telemetry/fan](https://github.com/john-/power_telemetry) board utiliz
 
 #### Modifications
 
-changed [Device::Chip::Adapter::LinuxKernel](https://metacpan.org/source/SIMCOP/Device-Chip-Adapter-LinuxKernel-0.00001) by uncommenting this line:
+changed [Device::Chip::Adapter::LinuxKernel](https://metacpan.org/source/SIMCOP/Device-Chip-Adapter-LinuxKernel-0.00001) by un-commenting this line:
 
     $self->{max_rate} = delete $args{max_bitrate}; # We're unable to affect this from userland it seems
+
+changed [Device::Chip::INA219](https://metacpan.org/source/PEVANS/Device-Chip-INA219-0.05) by modifying sub I2C_options to pass %params:
+
+    sub I2C_options
+    {
+        my $self = shift;
+        my %params = @_;
+    
+        my $addr = delete $params{addr} // 0x40;
+        $addr = oct $addr if $addr =~ m/^0/;
+
+        return (
+            addr        => $addr,
+            max_bitrate => 100E3,
+            %params,    # pass the parameters along
+        );
+    }
