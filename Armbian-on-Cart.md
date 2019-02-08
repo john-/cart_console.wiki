@@ -3,4 +3,5 @@
 
 apt install airspy
 apt install osmo-sdr
+apt install gr-osmosdr
 apt install gnuradio
