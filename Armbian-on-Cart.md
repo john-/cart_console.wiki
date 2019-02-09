@@ -7,4 +7,4 @@
     ssh-copy-id -i ~/.ssh/id_rsa.pub user@host
 
 
-    apt install soapysdr-module-airspy
+    apt install libsoapysdr-dev soapysdr-module-airspy cmake 
