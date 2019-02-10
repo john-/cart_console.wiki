@@ -3,8 +3,8 @@
 
 `apt install airspy osmo-sdr gr-osmosdr gnuradio`
 
-ssh-keygen
-ssh-copy-id -i ~/.ssh/id_rsa.pub user@host
+`ssh-keygen
+ssh-copy-id -i ~/.ssh/id_rsa.pub user@host`
 
 
 apt install libsoapysdr-dev soapysdr-module-airspy cmake # Soapy was for POC only
