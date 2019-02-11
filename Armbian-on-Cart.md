@@ -12,6 +12,10 @@
     su postgres
     psql -f dumped.sql
 
+# stuff
+
+    apt install emacs-nox
+
 # perl
 
 Run cpan as normal user and select "sudo" for how to install modules.
