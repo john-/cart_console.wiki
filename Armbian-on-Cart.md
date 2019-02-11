@@ -7,3 +7,7 @@
     ssh-copy-id -i ~/.ssh/id_rsa.pub user@host
 
     apt install libsoapysdr-dev soapysdr-module-airspy cmake # Soapy was for POC only
+
+    apt install postgresql
+    su postgres
+    psql -f dumped.sql
