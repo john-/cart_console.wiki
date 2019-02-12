@@ -13,13 +13,14 @@
     psql -f dumped.sql
 
 # stuff
-
     apt install emacs-nox
 
 # perl
-
 Run cpan as normal user and select "sudo" for how to install modules.
 
 # nginx
-
     apt install nginx
+
+# cart_console
+    cd ~/dev
+    git clone git@github.com:john-/cart_console.git
