@@ -8,6 +8,11 @@
 
     apt install libsoapysdr-dev soapysdr-module-airspy cmake # Soapy was for POC only
 
+# location for applications
+sudo mkdir /cart
+sudo chown <user> /cart
+sudo chgrp <user> /cart
+
 # database
     apt install postgresql
     su postgres
