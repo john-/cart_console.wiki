@@ -8,9 +8,18 @@
 
     apt install libsoapysdr-dev soapysdr-module-airspy cmake # Soapy was for POC only
 
+# database
     apt install postgresql
     su postgres
     psql -f dumped.sql
+
+    # change /etc/postgresql/9.6/main/pg_hba.conf to "trust"
+    # "local" is for Unix domain socket connections only                                               
+    local   all             all                                     trust
+    # IPv4 local connections:                                                                          
+    host    all             all             127.0.0.1/32            trust
+    # IPv6 local connections:                                                                          
+    host    all             all             ::1/128                 trust
 
 # stuff
     apt install emacs-nox
