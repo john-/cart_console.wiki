@@ -24,3 +24,5 @@ Run cpan as normal user and select "sudo" for how to install modules.
 # cart_console
     cd ~/dev
     git clone git@github.com:john-/cart_console.git
+
+Follow INSTALL
