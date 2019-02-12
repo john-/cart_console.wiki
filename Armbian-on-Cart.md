@@ -36,7 +36,7 @@ Run cpan as normal user and select "sudo" for how to install modules.
     apt install nginx
 
 # cart_console
-    cd ~/dev
+    cd /cart
     git clone git@github.com:john-/cart_console.git
 
 Follow INSTALL
