@@ -40,3 +40,9 @@ Run cpan as normal user and select "sudo" for how to install modules.
     git clone git@github.com:john-/cart_console.git
 
 Follow INSTALL
+
+# rtl_fm-scanner
+cd /cart
+git clone git@github.com:john-/rtl_fm-scanner.git
+cd rtl_fm-scanner
+git checkout -t origin/move_to_file_watcher   # only if this branch is needed
