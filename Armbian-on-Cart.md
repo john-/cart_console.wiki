@@ -58,3 +58,4 @@ Follow INSTALL
     cd /cart
     git clone git@github.com:john-/leaderboard.git
 
+Follow INSTALL
