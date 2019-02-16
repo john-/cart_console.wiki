@@ -11,9 +11,9 @@ Run armbian-config to set timezone and hostname.   I also disabled ipv6 which ca
     apt install libsoapysdr-dev soapysdr-module-airspy cmake # Soapy was for POC only
 
 # location for applications
-sudo mkdir /cart
-sudo chown <user> /cart
-sudo chgrp <user> /cart
+    sudo mkdir /cart
+    sudo chown <user> /cart
+    sudo chgrp <user> /cart
 
 # database
     apt install postgresql
