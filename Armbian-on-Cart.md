@@ -1,6 +1,8 @@
 # Steps to install Armbian on cart3.
 [Getting Started](https://docs.armbian.com/User-Guide_Getting-Started/)
 
+Run armbian-config to set timezone and hostname.   I also disabled ipv6 which caused issue with gpsd (see below for workaround).
+
     apt install airspy osmo-sdr gr-osmosdr gnuradio
 
     ssh-keygen
