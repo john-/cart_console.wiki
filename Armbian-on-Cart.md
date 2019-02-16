@@ -59,3 +59,9 @@ Follow INSTALL
     git clone git@github.com:john-/leaderboard.git
 
 Follow INSTALL
+
+# data_gather
+    cd /cart
+    git clone git@github.com:john-/data_gather.git
+
+Follow INSTALL
