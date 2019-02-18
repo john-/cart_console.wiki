@@ -77,3 +77,5 @@ Follow INSTALL
 # cart_cli
     cd /cart
     git clone git@github.com:john-/cart_cli.git
+
+follow INSTALL
