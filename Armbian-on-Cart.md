@@ -28,6 +28,12 @@ Run armbian-config to set timezone and hostname.   I also disabled ipv6 which ca
     # IPv6 local connections:                                                                          
     host    all             all             ::1/128                 trust
 
+For doing backups:
+    # Database administrative login by Unix domain socket
+    local   all             postgres                                trust
+
+Yes, find a different way.
+
 # stuff
     apt install emacs-nox
 
