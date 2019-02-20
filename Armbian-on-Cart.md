@@ -14,6 +14,7 @@ Run armbian-config to set timezone and hostname.   I also disabled ipv6 which ca
     sudo mkdir /cart
     sudo chown <user> /cart
     sudo chgrp <user> /cart
+    mkdir /cart/data
 
 # database
     apt install postgresql
@@ -29,6 +30,7 @@ Run armbian-config to set timezone and hostname.   I also disabled ipv6 which ca
     host    all             all             ::1/128                 trust
 
 For doing backups:
+
     # Database administrative login by Unix domain socket
     local   all             postgres                                trust
 
