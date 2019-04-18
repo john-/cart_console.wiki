@@ -39,3 +39,8 @@ Do things like /cart/data/backup/README on previous system to generate a DB dump
     # IPv6 local connections:
     host    all             all             ::1/128                 trust
 
+# cart_console
+    cd /cart
+    git clone git@github.com:john-/cart_console.git
+
+Follow INSTALL
