@@ -13,7 +13,7 @@ Edit /etc/hostname to change hostname
     usermod -aG sudo <user>
 
 # stuff
-    apt install emacs-nox git
+    apt install emacs-nox git screen
 
 From random hosts:
 
