@@ -3,6 +3,8 @@ For the N2 (cart4) starting with stock lubuntu.   Change default runlevel to be 
 
     dpkg-reconfigure tzdata
 
+Edit /etc/hostname to change hostname
+
     apt-get update
     apt-get dist-upgrade
 
