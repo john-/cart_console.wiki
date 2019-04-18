@@ -7,3 +7,8 @@ For the N2 (cart4) starting with stock lubuntu.   Change default runlevel to be 
     apt install airspy osmo-sdr gr-osmosdr gnuradio zsh
 
     usermod -aG sudo <user>
+
+From random hosts:
+
+   ssh-copy-id -i ~/.ssh/id_rsa.pub user@host
+
