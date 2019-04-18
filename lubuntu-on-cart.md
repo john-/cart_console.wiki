@@ -14,3 +14,10 @@ From random hosts:
 
    ssh-copy-id -i ~/.ssh/id_rsa.pub user@host
 
+# database
+Do things like /cart/data/backup/README on previous system to generate a DB dump.   Copy over dump file and README to new system.
+
+    apt install postgresql
+    su postgres
+    psql -f dumped.sql
+
