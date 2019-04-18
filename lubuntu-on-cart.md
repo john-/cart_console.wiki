@@ -27,7 +27,8 @@ Do things like /cart/data/backup/README on previous system to generate a DB dump
     psql -f dumped.sql
 
 /etc/postgresql/10/main/pg_hba.conf
-    # Database administrative login by Unix domain socket                                              
+
+    # Database administrative login by Unix domain socket
     local   all             postgres                                trust
 
     # TYPE  DATABASE        USER            ADDRESS                 METHOD
