@@ -3,3 +3,7 @@ For the N2 (cart4) starting with stock lubuntu.   Change default runlevel to be 
 
     apt-get update
     apt-get dist-upgrade
+
+    apt install airspy osmo-sdr gr-osmosdr gnuradio zsh
+
+    usermod -aG sudo <user>
