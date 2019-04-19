@@ -66,7 +66,7 @@ Do things like /cart/data/backup/README on previous system to generate a DB dump
 # perl
 Run cpan as normal user and select "sudo" for how to install modules.
 
-# add ssh pub key to github account
+# add ssh pub key to github account and set email/user name
 
 # cart_console
     cd /cart
