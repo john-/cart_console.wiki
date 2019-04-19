@@ -34,6 +34,12 @@ From appropriate hosts:
     sudo apt install gnuradio # needed to install this after above due to qt5 dependency error
     volk_profile # to optimize gnuradio.
 
+# base directories
+    sudo mkdir /cart
+    sudo chown <user> /cart
+    sudo chgrp <user> /cart
+    mkdir -p /cart/data/backup
+
 # database
 Do things like /cart/data/backup/README on previous system to generate a DB dump.   Copy over dump file and README to new system.
 
@@ -53,6 +59,14 @@ Do things like /cart/data/backup/README on previous system to generate a DB dump
     host    all             all             127.0.0.1/32            trust
     # IPv6 local connections:
     host    all             all             ::1/128                 trust
+
+# nginx
+    sudo apt install nginx
+
+# perl
+Run cpan as normal user and select "sudo" for how to install modules.
+
+# add ssh pub key to github account
 
 # cart_console
     cd /cart
