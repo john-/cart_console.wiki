@@ -13,7 +13,7 @@ Edit /etc/hostname to change hostname
     usermod -aG sudo <user>
 
 # stuff
-    apt install emacs-nox git screen
+    apt install emacs-nox git screen rsync
 
 From random hosts:
 
@@ -44,6 +44,13 @@ Do things like /cart/data/backup/README on previous system to generate a DB dump
     git clone git@github.com:john-/cart_console.git
 
 Follow INSTALL
+
+# ham2mon
+    cd /cart
+    git clone git@github.com:john-/ham2mon.git
+    git checkout -t origin/gain_changes_squashed   # only if this branch is needed
+
+Run volk_profile to optimize gnuradio.
 
 # rtl_fm-scanner
     cd /cart
