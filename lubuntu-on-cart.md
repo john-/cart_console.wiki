@@ -30,7 +30,8 @@ From appropriate hosts:
     ssh-copy-id -i ~/.ssh/id_rsa.pub user@host
 
 # gnuradio stuff
-    sudo apt install airspy osmo-sdr gr-osmosdr gnuradio
+    sudo apt install airspy osmo-sdr gr-osmosdr
+    sudo apt install gnuradio # needed to install this after above due to qt5 dependency error
 
 # database
 Do things like /cart/data/backup/README on previous system to generate a DB dump.   Copy over dump file and README to new system.
