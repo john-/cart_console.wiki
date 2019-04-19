@@ -6,8 +6,6 @@ For the N2 (cart4) starting with minimal ubuntu image:  [ubuntu minimal](https:/
     sudo reboot
 
     # after reboot
-    
-
     dpkg-reconfigure tzdata
 
 Edit /etc/hostname to change hostname
@@ -15,7 +13,8 @@ Edit /etc/hostname to change hostname
 # stuff
     apt install emacs-nox git screen rsync zsh
 
-
+    useradd -m -s /usr/bin/zsh <user>
+    passwd <user>
     usermod -aG sudo <user>
 
     apt install airspy osmo-sdr gr-osmosdr gnuradio zsh
