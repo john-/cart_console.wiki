@@ -32,6 +32,7 @@ From appropriate hosts:
 # gnuradio stuff
     sudo apt install airspy osmo-sdr gr-osmosdr
     sudo apt install gnuradio # needed to install this after above due to qt5 dependency error
+    volk_profile # to optimize gnuradio.
 
 # database
 Do things like /cart/data/backup/README on previous system to generate a DB dump.   Copy over dump file and README to new system.
@@ -64,7 +65,7 @@ Follow INSTALL
     git clone git@github.com:john-/ham2mon.git
     git checkout -t origin/gain_changes_squashed   # only if this branch is needed
 
-Run volk_profile to optimize gnuradio.
+
 
 # rtl_fm-scanner
     cd /cart
