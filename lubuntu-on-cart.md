@@ -1,19 +1,27 @@
-For the N2 (cart4) starting with stock lubuntu.   Change default runlevel to be multiuser (instead of graphic)
-    systemctl set-default multi-user.target
+For the N2 (cart4) starting with minimal ubuntu image:  [ubuntu minimal](https://wiki.odroid.com/odroid-n2/os_images/ubuntu/20190329)
+
+    # from that page
+    sudo apt update
+    sudo apt full-upgrade
+    sudo reboot
+
+    # after reboot
+    
 
     dpkg-reconfigure tzdata
 
 Edit /etc/hostname to change hostname
 
-    apt-get update
-    apt-get dist-upgrade
+# stuff
+    apt install emacs-nox git screen rsync zsh
 
-    apt install airspy osmo-sdr gr-osmosdr gnuradio zsh
 
     usermod -aG sudo <user>
 
-# stuff
-    apt install emacs-nox git screen rsync
+    apt install airspy osmo-sdr gr-osmosdr gnuradio zsh
+
+
+
 
 From random hosts:
 
