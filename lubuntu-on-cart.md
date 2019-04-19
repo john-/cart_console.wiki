@@ -77,9 +77,8 @@ Follow INSTALL
 # ham2mon
     cd /cart
     git clone git@github.com:john-/ham2mon.git
+    cd ham2mon
     git checkout -t origin/gain_changes_squashed   # only if this branch is needed
-
-
 
 # rtl_fm-scanner
     cd /cart
