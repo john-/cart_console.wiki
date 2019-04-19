@@ -67,6 +67,8 @@ Do things like /cart/data/backup/README on previous system to generate a DB dump
 Run cpan as normal user and select "sudo" for how to install modules.
 
 # add ssh pub key to github account and set email/user name
+    git config --global user.email "email@example.com"
+    git config --global user.name "name"
 
 # cart_console
     cd /cart
