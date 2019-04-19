@@ -17,14 +17,24 @@ Edit /etc/hostname to change hostname
     passwd <user>
     usermod -aG sudo <user>
 
-    apt install airspy osmo-sdr gr-osmosdr gnuradio zsh
+At this point can login remotely as user.
 
+On odroid:
 
+    ssh-keygen
 
+The keys can be copied to other hosts as appropriate
 
 From random hosts:
 
-   ssh-copy-id -i ~/.ssh/id_rsa.pub user@host
+    ssh-copy-id -i ~/.ssh/id_rsa.pub user@host
+
+
+    sudo apt install airspy osmo-sdr gr-osmosdr gnuradio zsh
+
+
+
+
 
 # database
 Do things like /cart/data/backup/README on previous system to generate a DB dump.   Copy over dump file and README to new system.
