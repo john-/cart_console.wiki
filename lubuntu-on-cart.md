@@ -25,16 +25,12 @@ On odroid:
 
 The keys can be copied to other hosts as appropriate
 
-From random hosts:
+From appropriate hosts:
 
     ssh-copy-id -i ~/.ssh/id_rsa.pub user@host
 
-
-    sudo apt install airspy osmo-sdr gr-osmosdr gnuradio zsh
-
-
-
-
+# gnuradio stuff
+    sudo apt install airspy osmo-sdr gr-osmosdr gnuradio
 
 # database
 Do things like /cart/data/backup/README on previous system to generate a DB dump.   Copy over dump file and README to new system.
