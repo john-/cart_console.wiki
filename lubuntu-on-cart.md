@@ -19,7 +19,7 @@ Edit /etc/hostname to change hostname
 
 At this point can login remotely as user.
 
-[Change prompt to reflect gut repo information](https://stackoverflow.com/a/12935606)
+[Change prompt to reflect git repo information](https://stackoverflow.com/a/12935606)
 
 On odroid:
 
