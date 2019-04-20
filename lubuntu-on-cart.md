@@ -19,6 +19,8 @@ Edit /etc/hostname to change hostname
 
 At this point can login remotely as user.
 
+[Change prompt to reflect gut repo information](https://stackoverflow.com/a/12935606)
+
 On odroid:
 
     ssh-keygen
@@ -87,5 +89,11 @@ Follow INSTALL
     git clone git@github.com:john-/rtl_fm-scanner.git
     cd rtl_fm-scanner
     git checkout -t origin/move_to_file_watcher   # only if this branch is needed
+
+Follow INSTALL
+
+# leaderboard
+    cd /cart
+    git clone git@github.com:john-/leaderboard.git
 
 Follow INSTALL
