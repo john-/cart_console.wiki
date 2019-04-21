@@ -109,3 +109,9 @@ Follow INSTALL
     git clone git@github.com:john-/tail_log.git
 
 Follow INSTALL
+
+# cart_cli
+    cd /cart
+    git clone git@github.com:john-/cart_cli.git
+
+follow INSTALL
