@@ -97,3 +97,15 @@ Follow INSTALL
     git clone git@github.com:john-/leaderboard.git
 
 Follow INSTALL
+
+# telem_control
+    cd /cart
+    git clone git@github.com:john-/telem_control.git
+
+Follow INSTALL
+
+# tail_log
+    cd /cart
+    git clone git@github.com:john-/tail_log.git
+
+Follow INSTALL
