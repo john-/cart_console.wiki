@@ -115,3 +115,9 @@ Follow INSTALL
     git clone git@github.com:john-/cart_cli.git
 
 follow INSTALL
+
+# trans_browse
+    cd /cart
+    git git@github.com:john-/trans_browse.git
+
+follow INSTALL
