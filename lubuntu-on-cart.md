@@ -128,3 +128,6 @@ follow INSTALL
 
 https://intel.github.io/mkl-dnn/dev_guide_build.html
 
+### opencv
+
+https://docs.opencv.org/3.4.1/d2/de6/tutorial_py_setup_in_ubuntu.html
