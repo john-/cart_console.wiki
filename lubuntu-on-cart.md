@@ -121,3 +121,10 @@ follow INSTALL
     git clone git@github.com:john-/trans_browse.git
 
 follow INSTALL
+
+# mxnet (prep for cart / these steps done in a container)
+
+## MKL-DNN
+
+https://intel.github.io/mkl-dnn/dev_guide_build.html
+
