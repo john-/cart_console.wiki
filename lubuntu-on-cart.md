@@ -130,6 +130,8 @@ https://mxnet.incubator.apache.org/versions/master/install/ubuntu_setup.html#ins
 
 ./install_mxnet_ubuntu_python.sh is in the mxnet source repository.
 
+The above worked.   Install perl API after that.  Everything stays in the source tree (no copy to OS directories).
+
 ## MKL-DNN
 
 Note: With how I compiled mxnet I don't think mkl-dnn was used.   Instead, mkl that came with mxnet was
