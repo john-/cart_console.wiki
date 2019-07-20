@@ -129,6 +129,8 @@ follow INSTALL
 Note: With how I compiled mxnet I don't think mkl-dnn was used.   Instead, mkl that came with mxnet was
 https://intel.github.io/mkl-dnn/dev_guide_build.html
 
+I wound up get link errors that stuff from /opt/intel was not found.   I can probably change make options to address this.   Instead, went and downloaded full package from Intel.
+
 ### opencv
 
 https://docs.opencv.org/3.4.1/d2/de6/tutorial_py_setup_in_ubuntu.html
