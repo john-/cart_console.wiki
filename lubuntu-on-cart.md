@@ -140,3 +140,7 @@ This has the basis for the make command that worked:
 https://mxnet.incubator.apache.org/versions/master/tutorials/mkldnn/MKLDNN_README.html
 
 make USE_OPENCV=1 USE_MKLDNN=1 USE_BLAS=mkl
+
+for build error not finding an opencv include:
+
+/usr/local/include# ln -s opencv4/opencv2/ opencv2
