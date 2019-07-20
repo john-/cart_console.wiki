@@ -124,6 +124,12 @@ follow INSTALL
 
 # mxnet (prep for cart / these steps done in a container)
 
+In the attempt after everything below I tried the quick install from here:
+
+https://mxnet.incubator.apache.org/versions/master/install/ubuntu_setup.html#install-the-mxnet-package-for-perl
+
+./install_mxnet_ubuntu_python.sh is in the mxnet source repository.
+
 ## MKL-DNN
 
 Note: With how I compiled mxnet I don't think mkl-dnn was used.   Instead, mkl that came with mxnet was
