@@ -126,8 +126,17 @@ follow INSTALL
 
 ## MKL-DNN
 
+Note: With how I compiled mxnet I don't think mkl-dnn was used.   Instead, mkl that came with mxnet was
 https://intel.github.io/mkl-dnn/dev_guide_build.html
 
 ### opencv
 
 https://docs.opencv.org/3.4.1/d2/de6/tutorial_py_setup_in_ubuntu.html
+
+# mxnet
+
+This has the basis for the make command that worked:
+
+https://mxnet.incubator.apache.org/versions/master/tutorials/mkldnn/MKLDNN_README.html
+
+make USE_OPENCV=1 USE_MKLDNN=1 USE_BLAS=mkl
