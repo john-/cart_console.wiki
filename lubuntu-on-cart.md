@@ -144,3 +144,7 @@ make USE_OPENCV=1 USE_MKLDNN=1 USE_BLAS=mkl
 for build error not finding an opencv include:
 
 /usr/local/include# ln -s opencv4/opencv2/ opencv2
+
+Had to ket pkg-config working for opencv as well:
+
+https://stackoverflow.com/questions/15320267/package-opencv-was-not-found-in-the-pkg-config-search-path
