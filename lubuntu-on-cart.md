@@ -141,9 +141,9 @@ This has the basis for the make command that worked:
 
 https://mxnet.incubator.apache.org/versions/master/tutorials/mkldnn/MKLDNN_README.html
 
-~/src/incubator-mxnet/build$ cmake  -GNinja -DUSE_OPENCV=1 -DUSE_MKL_IF_AVAILABLE=ON -DUSE_CUDA=OFF -DUSE_CUDA=OFF ../
-ninja
-sudo ninja install
+    ~/src/incubator-mxnet/build$ cmake  -GNinja -DUSE_OPENCV=1 -DUSE_MKL_IF_AVAILABLE=ON -DUSE_CUDA=OFF -DUSE_CUDA=OFF ../
+    ninja
+    sudo ninja install
 
 for build error not finding an opencv include:
 
