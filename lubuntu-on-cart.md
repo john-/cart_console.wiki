@@ -148,6 +148,7 @@ sudo ninja install
 for build error not finding an opencv include:
 
 cat opencv.pc
+
     prefix=/usr
     exec_prefix=${prefix}
     includedir=${prefix}/local/include
