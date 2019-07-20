@@ -145,6 +145,10 @@ https://mxnet.incubator.apache.org/versions/master/install/ubuntu_setup.html
     ninja
     sudo ninja install
 
+Had problems with perl API loading certain mkl libraries so trying this:
+
+cmake  -GNinja -DUSE_OPENCV=1 -DUSE_MKLDNN=1 -DUSE_CUDA=OFF -DUSE_CUDA=OFF ../
+
 for build error not finding an opencv include:
 
 cat opencv.pc
