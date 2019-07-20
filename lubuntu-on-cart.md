@@ -137,9 +137,9 @@ https://docs.opencv.org/3.4.1/d2/de6/tutorial_py_setup_in_ubuntu.html
 
 # mxnet
 
-This has the basis for the make command that worked:
+Used this for what built OK:
 
-https://mxnet.incubator.apache.org/versions/master/tutorials/mkldnn/MKLDNN_README.html
+https://mxnet.incubator.apache.org/versions/master/install/ubuntu_setup.html
 
     ~/src/incubator-mxnet/build$ cmake  -GNinja -DUSE_OPENCV=1 -DUSE_MKL_IF_AVAILABLE=ON -DUSE_CUDA=OFF -DUSE_CUDA=OFF ../
     ninja
