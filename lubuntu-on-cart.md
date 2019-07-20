@@ -141,12 +141,23 @@ This has the basis for the make command that worked:
 
 https://mxnet.incubator.apache.org/versions/master/tutorials/mkldnn/MKLDNN_README.html
 
-make USE_OPENCV=1 USE_MKLDNN=1 USE_BLAS=mkl
+~/src/incubator-mxnet/build$ cmake  -GNinja -DUSE_OPENCV=1 -DUSE_MKL_IF_AVAILABLE=ON -DUSE_CUDA=OFF -DUSE_CUDA=OFF ../
+ninja
+sudo ninja install
 
 for build error not finding an opencv include:
 
-/usr/local/include# ln -s opencv4/opencv2/ opencv2
+cat opencv.pc
+    prefix=/usr
+    exec_prefix=${prefix}
+    includedir=${prefix}/local/include
+    libdir=${exec_prefix}/local/lib
 
-Had to ket pkg-config working for opencv as well:
+    Name: opencv
+    Description: The opencv library
+    Version: 2.x.x
+    Cflags: -I${includedir}/opencv4 -I${includedir}/opencv4/opencv2
+    Libs: -L${libdir} -lopencv_calib3d -lopencv_imgproc -lopencv_contrib     -lopencv_legacy -lopencv_core -lopencv_ml -lopencv_features2d -lopencv_objdetect -lopencv_flann -lopencv_video -lopencv_highgui -lopencv_imcodecs
 
-https://stackoverflow.com/questions/15320267/package-opencv-was-not-found-in-the-pkg-config-search-path
+cp opencv.pc /usr/share/pkgconfig
+
