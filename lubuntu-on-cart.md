@@ -174,3 +174,12 @@ cat opencv.pc
 
 cp opencv.pc /usr/share/pkgconfig
 
+# training files
+
+create lst files
+
+    ./im2rec.py --list --train-ratio .8 --test-ratio .2 --recursive ~/cart/training/data ~/cart/training/
+
+create rec/idx files
+
+    ./im2rec.py ~/cart/training/data_ ~/cart/training --num-thread 16
