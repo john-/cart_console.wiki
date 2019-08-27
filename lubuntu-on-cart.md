@@ -124,7 +124,8 @@ follow INSTALL
 
 # mxnet on the cart
 
-clone incubator-mxnet
+clone incubator-mxnet:
+git clone --recursive https://github.com/apache/incubator-mxnet.git # tried this due to error
 run ./install_mxnet_ubuntu_python.sh from docs/install
 
 because of missing .h do apt installs from here https://ahmedibrahimvt.wordpress.com/2017/02/19/fatal-error-hdf5-h-no-such-file-or-directory/
