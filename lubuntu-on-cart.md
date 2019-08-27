@@ -145,9 +145,10 @@ Execute:
 
 add to .zshrc:
 
-    MXNET_HOME=/cart/incubator-mxnet
+    BASE=/cart
+    MXNET_HOME=/${BASE}/incubator-mxnet
     export LD_LIBRARY_PATH=${MXNET_HOME}/lib
-    export PERL5LIB=${HOME}/perl5/lib/perl5
+    export PERL5LIB=/${BASE}/perl5/lib/perl5
 
 # mxnet (prep for cart / these steps done in a container)
 
