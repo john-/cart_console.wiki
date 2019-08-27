@@ -133,9 +133,14 @@ because of missing .h do apt installs from here https://ahmedibrahimvt.wordpress
 At least one of not found and another was up to date already.
 
 Had to install fortran for install:
-apt-get install gfortran
+    apt-get install gfortran
 
 change last make entry to -j 1 to avoid out of memory error
+
+add to .zshrc:
+    MXNET_HOME=/cart/incubator-mxnet
+    export LD_LIBRARY_PATH=${MXNET_HOME}/lib
+    export PERL5LIB=${HOME}/perl5/lib/perl5
 
 # mxnet (prep for cart / these steps done in a container)
 
