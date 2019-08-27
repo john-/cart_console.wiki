@@ -135,6 +135,8 @@ At least one of not found and another was up to date already.
 Had to install fortran for install:
 apt-get install gfortran
 
+change last make entry to -j 1 to avoid out of memory error
+
 # mxnet (prep for cart / these steps done in a container)
 
 In the attempt after everything below I tried the quick install from here:
