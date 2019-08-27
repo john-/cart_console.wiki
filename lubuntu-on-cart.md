@@ -125,19 +125,26 @@ follow INSTALL
 # mxnet on the cart
 
 clone incubator-mxnet:
-git clone --recursive https://github.com/apache/incubator-mxnet.git # tried this due to error
-run ./install_mxnet_ubuntu_python.sh from docs/install
+
+    cd /cart
+    git clone --recursive https://github.com/apache/incubator-mxnet.git # tried this due to error
 
 because of missing .h do apt installs from here https://ahmedibrahimvt.wordpress.com/2017/02/19/fatal-error-hdf5-h-no-such-file-or-directory/
 
 At least one of not found and another was up to date already.
 
 Had to install fortran for install:
+
     apt-get install gfortran
 
 change last make entry to -j 1 to avoid out of memory error
 
+Execute:
+
+    ./install_mxnet_ubuntu_python.sh from docs/install
+
 add to .zshrc:
+
     MXNET_HOME=/cart/incubator-mxnet
     export LD_LIBRARY_PATH=${MXNET_HOME}/lib
     export PERL5LIB=${HOME}/perl5/lib/perl5
