@@ -131,6 +131,7 @@ because of missing .h do apt installs from here https://ahmedibrahimvt.wordpress
 
 At least one of not found and another was up to date already.
 
+Had to install fortran for install.
 
 # mxnet (prep for cart / these steps done in a container)
 
