@@ -150,7 +150,7 @@ add to .zshrc:
     export LD_LIBRARY_PATH=${MXNET_HOME}/lib
     export PERL5LIB=${BASE}/perl5/lib/perl5
 
-Use the above for perl install instructions.
+Use the above for perl install instructions.   Change ${HOME} to /cart
 
 # mxnet (prep for cart / these steps done in a container)
 
